@@ -151,7 +151,7 @@ plugins:
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      title: Campaign Wiki
+      title: Campign Wiki
       sort:
         - { by: folder, direction: desc }
         - title

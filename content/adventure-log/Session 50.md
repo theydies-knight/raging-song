@@ -1,3 +1,7 @@
+---
+title: What Do Gods Fear?
+date: 2026-11-29
+---
 # What Do Gods Fear
 
 ## Summary

@@ -7,6 +7,8 @@ class:
   - College of Glamour
 affiliations:
   - "[[The Raging Song]]"
+  - "[[Ziggy|Ziggy Stardust]]"
+  - "[[London Castle]]"
 summary: A talented musician and master of glamour, her sharp wit is accompanied by a stronger heart.
 aliases:
   - Melody

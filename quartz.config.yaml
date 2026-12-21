@@ -155,7 +155,7 @@ plugins:
     options:
       title: Campign Wiki
       sort:
-        - { by: folder, direction: desc }
+        - { by: folder, direction: asc }
         - title
     layout:
       position: left
@@ -241,7 +241,7 @@ plugins:
       position: footer
       priority: 50
   - source: "@quartz-community/recent-notes"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/spacer"
     enabled: true
     options: {}

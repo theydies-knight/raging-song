@@ -1,4 +1,5 @@
 ---
+title: Rage Against a Web
 date: 2026-11-22
 ---
 ## Summary

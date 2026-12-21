@@ -1,4 +1,5 @@
 ---
+title: Just a Poke in the Eye
 date: 2026-11-01
 ---
 ## Summary

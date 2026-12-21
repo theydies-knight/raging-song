@@ -2,18 +2,18 @@
 title: Flirtations and Translations
 date: 2026-12-13
 ---
-
+# Flirtations and Translations
 ## Summary
 
-Inside the shelter of a *Leomund's Tiny Hut*, the priest of Lathander prepared a costly ritual to restore the sun god to his dominion after the party delivered [[Nezznar, the Spider|Nezznar]]'s Netherese fragment to Toff and Gwyn Oresong, leaving 6,000 gold tucked in Toff's pockets. Outside the protective dome, Phandalin reeled from four coordinated crimes: a leaning Miner's Exchange, a desecrated Shrine of Luck trapping townsfolk inside, a break-in at the Sleeping Giant, and a shattered well behind Barthen's Provisions. Across town, Melody Sparkleheart's former manager, Ziggy, sold *Magic Mouth* music stones through the Miner's Exchange, flooding the streets with constant tunes.
+Inside the shelter of a *Leomund's Tiny Hut*, the priest of Lathander prepared a costly ritual to restore the sun god to his dominion after the party delivered [[Nezznar, the Spider|Nezznar]]'s Netherese fragment to [[Toff]] and [[Gwyn Oresong]], leaving 6,000 gold tucked in Toff's pockets. Outside the protective dome, Phandalin reeled from four coordinated crimes: a leaning Miner's Exchange, a desecrated [[Shrine of Luck]] trapping townsfolk inside, a break-in at the [[The Sleeping Giant]], and a shattered well behind [[Barthen's Provisions]]. Across town, Melody Sparkleheart's former manager, Ziggy, sold *Magic Mouth* music stones through the Miner's Exchange, flooding the streets with constant tunes.
 
-The adventurers visited the Miner's Exchange to start their investigation, finding austere guildmaster Halia Thornton directing workers around the tilted building. Aeolus spent a Wild Shape use to shift into a giant crab and haul boulders, Jae Pierre lifted a heavy stone into position with a dirty 20 Strength check, Alinar leaped atop the block and kicked it tight with a 17 Dexterity check, and Melody played up her labor with a Performance check to win over the crowd. Once the wall stood firm, Jae Pierre accepted a *Guidance* blessing and a *Druidcraft* rose from Aeolus, stepped up with Melody's assistance, and pitched a rigid courtship line to Halia. Spending his Lyric Inspiration to hit a 16 Persuasion total, Jae Pierre landed a lunch date for the next day and learned that strange goblins had shoved Halia with an unseen force before fleeing south with an obsidian cornerstone.
+The adventurers visited the [[Miner's Exchange]] to start their investigation, finding austere guildmaster [[Halia Thornton]] directing workers around the tilted building. Aeolus spent a Wild Shape use to shift into a giant crab and haul boulders, Jae Paire lifted a heavy stone into position with a dirty 20 Strength check, Alinar leaped atop the block and kicked it tight with a 17 Dexterity check, and Melody played up her labor with a Performance check to win over the crowd. Once the wall stood firm, [[Jae Paire]] accepted a *Guidance* blessing and a *Druidcraft* rose from [[Aeolus Stormcaller|Aeolus]], stepped up with [[Melody Sparkleheart|Melody]]'s assistance, and pitched a rigid courtship line to Halia. Spending his Lyric Inspiration to hit a 16 Persuasion total, Jae Paire landed a lunch date for the next day and learned that strange goblins had shoved Halia with an unseen force before fleeing south with an obsidian cornerstone.
 
-Aeolus summoned his osprey familiar, Ozzy, to spot the raiders' trail, and the party tracked the footprints south for an hour into a dense copse of trees. Jae Pierre listened from the treeline on a 19 Perception check and counted five to ten goblins ahead. Hoping to bluff past their guards, Melody recalled a bawdy goblin drinking song with a 15 History check and marched into camp on a 20 Performance check, fiddling and singing in Goblin while her companions followed. Most of the goblins danced to the raucous tune, though two hung back and beamed a telepathic demand into the adventurers' minds.
+Aeolus summoned his osprey familiar, Ozy, to spot the raiders' trail, and the party tracked the footprints south for an hour into a dense copse of trees. Jae Paire listened from the treeline on a 19 Perception check and counted five to ten goblins ahead. Hoping to bluff past their guards, Melody recalled a bawdy goblin drinking song with a 15 History check and marched into camp on a 20 Performance check, fiddling and singing in Goblin while her companions followed. Most of the goblins danced to the raucous tune, though two hung back and beamed a telepathic demand into the adventurers' minds.
 
-Aeolus studied the mental static with a 24 Arcana check, recognizing illithid influence on goblins born with psionic power rather than mind flayer thralls. He eased tensions with a *Message* cantrip and a Heroic Inspiration reroll on Persuasion, drawing the commander Pochak into a parley. Alinar addressed Pochak in Deep Speech after hearing the raiders call themselves the Sawplees—the illithid word for goblin—and Aeolus confirmed through Insight that they operated as linked individuals rather than a hive mind. When Pochak refused to return the stone or name his home, Melody cast *Charm Person*, causing the goblin to roll a natural 1 and spill his tribe's secrets. Pochak confessed that four Sawplee teams had raided Phandalin's well, bar, shrine, and shop to gather Netherese obelisk shards for their goblin leader, Ruxithid, at Zorzula's Rest.
+Aeolus studied the mental static with a 24 Arcana check, recognizing *illithid influence on goblins born with psionic power rather than mind flayer thralls*. He eased tensions with a *Message* cantrip and a Heroic Inspiration reroll on Persuasion, drawing the commander Pochak into a parley. [[Alinar Dormitor|Alinar]] addressed [[Pochak]] in Deep Speech after hearing the raiders call themselves the Sawplees—the illithid word for goblin—and Aeolus confirmed through Insight that they operated as linked individuals rather than a hive mind. When Pochak refused to return the stone or name his home, Melody cast *Charm Person*, causing the goblin to roll a natural 1 and spill his tribe's secrets. Pochak confessed that four Sawplee teams had raided Phandalin's well, bar, shrine, and shop to gather Netherese [[Obelisk Shards|obelisk shards]] for their goblin leader, [[Ruxithid]], at [[Zorzula's Rest]].
 
-Before Pochak could reveal any leads on Phandalin's missing people, a companion slapped sense back into him and broke Melody's spell. Shouting that Pochak had ruined their plan, the Sawplee goblins drew their weapons as both sides rolled initiative. The session paused on the brink of combat, leaving the camp ambush—and Jae Pierre's looming lunch with a suspected Zhentarim operative—waiting for next time.
+Before Pochak could reveal any leads on Phandalin's missing people, a companion slapped sense back into him and broke Melody's spell. Shouting that Pochak had ruined their plan, the Sawplee goblins drew their weapons as both sides rolled initiative. The session paused on the brink of combat, leaving the camp ambush—and Jae Paire's looming lunch with a suspected Zhentarim operative—waiting for next time.
 
 ## Threads
 
@@ -23,21 +23,21 @@ Before Pochak could reveal any leads on Phandalin's missing people, a companion 
 - **Missing Townsfolk**: Pochak denied that his goblins kidnapped Phandalin's residents, leaving the true abductors unknown.
 - **Lathander's Ritual**: Inside *Leomund's Tiny Hut*, the priest of Lathander continues preparing the ritual to bring Lathander back into his sphere of dominion.
 - **Ziggy's Music Stones**: Ziggy distributes *Magic Mouth* music stones through the Miner's Exchange, blanketing Phandalin in noise.
-- **Jae Pierre's Luncheon & Halia's Secret**: Jae Pierre promised to dine with Halia Thornton the next day, unaware that his companions suspect her of Zhentarim ties.
+- **Jae Paire's Luncheon & Halia's Secret**: Jae Paire promised to dine with Halia Thornton the next day, unaware that his companions suspect her of Zhentarim ties.
 
 ## Memorable Moments
 
 > [!note]
-> "Excuse me, hello there. I couldn't help but notice your extraordinary efforts and composure in conducting the elaborate repair efforts for this beautiful and important structure, and I thought it'd be remiss to not call to your attention my appreciation for such things and offer you a small token of that appreciation. The name is Jae Pierre. And you are?"
-> - Jae Pierre
+> "Excuse me, hello there. I couldn't help but notice your extraordinary efforts and composure in conducting the elaborate repair efforts for this beautiful and important structure, and I thought it'd be remiss to not call to your attention my appreciation for such things and offer you a small token of that appreciation. The name is Jae Paire. And you are?"
+> - Jae Paire
 > 
-> *Backed by a Druidcraft rose, Guidance, and Melody's help, Jae Pierre spent Lyric Inspiration to reach a 16 Persuasion check—then tripped over his own feet on the exit while a worker's shout drew Halia's gaze.*
+> *Backed by a Druidcraft rose, Guidance, and Melody's help, Jae Paire spent Lyric Inspiration to reach a 16 Persuasion check—then tripped over his own feet on the exit while a worker's shout drew Halia's gaze.*
 
 > [!note]
 > "Stiff as a gourd, more like it."
-> - Jae Pierre
+> - Jae Paire
 > 
-> *Jae Pierre fired back after Melody mocked his rigid flirting style, coining a phrase that baffled the entire table.*
+> *Jae Paire fired back after Melody mocked his rigid flirting style, coining a phrase that baffled the entire table.*
 
 > [!note]
 > "Shut up, Pochak! You said too much. By now, our entire plan is in trouble."
@@ -60,29 +60,29 @@ Before Pochak could reveal any leads on Phandalin's missing people, a companion 
 
 ### Stabilizing the Miner's Exchange
 *The heroes pitch in alongside town workers to shore up Halia Thornton's leaning building.*
-- Jae Pierre spots Halia Thornton directing repairs and rolls Perception with advantage, learning she refuses to speak until the structure stands safe.
-- Jae Pierre heaves a boulder into place with a dirty 20 Strength check.
+- Jae Paire spots Halia Thornton directing repairs and rolls Perception with advantage, learning she refuses to speak until the structure stands safe.
+- Jae Paire heaves a boulder into place with a dirty 20 Strength check.
 - Alinar sprints atop the stone and kicks it tight with a 17 Dexterity check.
 - Aeolus spends a Wild Shape charge to become a giant crab and haul earth and rocks, while Melody rolls Performance to convince onlookers of her vital labor.
 
 ### A Rose for Miss Thornton
-*Jae Pierre courts Halia Thornton and secures both a lunch date and leads on the thieves.*
-- Aeolus casts *Guidance* on Jae Pierre and uses *Druidcraft* to bloom a rose, while Melody takes the Help action.
-- Jae Pierre rolls Persuasion with advantage plus 1d4 (*Guidance*) for a 13, then spends his Lyric Inspiration (1d8) for a 16 total.
+*Jae Paire courts Halia Thornton and secures both a lunch date and leads on the thieves.*
+- Aeolus casts *Guidance* on Jae Paire and uses *Druidcraft* to bloom a rose, while Melody takes the Help action.
+- Jae Paire rolls Persuasion with advantage plus 1d4 (*Guidance*) for a 13, then spends his Lyric Inspiration (1d8) for a 16 total.
 - Halia agrees to meet for lunch the next day and reports that unusual goblins shoved her with an unseen force, stole tools and an obsidian "lucky" cornerstone, and fled south toward a copse of trees.
-- Jae Pierre rolls a Dexterity save with advantage as he leaves, tripping over his own feet right as a shout draws Halia's attention elsewhere.
+- Jae Paire rolls a Dexterity save with advantage as he leaves, tripping over his own feet right as a shout draws Halia's attention elsewhere.
 
 ### Tracking the Raiders South
 *Ozzy guides the adventurers through the woods toward a rowdy goblin camp.*
 - Aeolus summons his osprey familiar, Ozzy, to trace tracks leading south for about an hour's travel.
-- The party follows the trail with tracking checks—Jae Pierre rolls a natural 1 while his allies keep pace—and reaches a dense copse of trees.
-- Hearing high, nasal voices ahead, Jae Pierre rolls a 19 Perception check with advantage and counts five to ten goblins.
+- The party follows the trail with tracking checks—Jae Paire rolls a natural 1 while his allies keep pace—and reaches a dense copse of trees.
+- Hearing high, nasal voices ahead, Jae Paire rolls a 19 Perception check with advantage and counts five to ten goblins.
 
 ### Fiddles, Telepathy, and Deep Speech
 *Melody struts into the camp with a goblin drinking song while psionic probes test the party.*
 - Melody rolls a 15 History check to recall a goblin drinking song and a 20 Performance check (natural 10 + 10) fiddling and singing in Goblin as she approaches the camp.
-- Most goblins dance along, though Perception checks reveal Melody lost in her music (3), Aeolus alert (26), and Jae Pierre sharp-eyed (natural 20).
-- A telepathic voice questions the group's motives, and Jae Pierre points out the concentrating goblin commander, Pochak.
+- Most goblins dance along, though Perception checks reveal Melody lost in her music (3), Aeolus alert (26), and Jae Paire sharp-eyed (natural 20).
+- A telepathic voice questions the group's motives, and Jae Paire points out the concentrating goblin commander, Pochak.
 - Aeolus rolls a 24 Arcana check, determining that illithid energy touched these goblins' innate psionics without turning them into thralls.
 - Aeolus casts *Message* to soothe Pochak and burns Heroic Inspiration to reroll Persuasion, convincing the commander to parlay.
 - Alinar switches to Deep Speech upon hearing Pochak name the "Sawplees," realizing the word means goblin, while Aeolus uses Insight to confirm the goblins think as distinct individuals.
@@ -92,12 +92,12 @@ Before Pochak could reveal any leads on Phandalin's missing people, a companion 
 - When Pochak refuses to share his home or return the cornerstone, Melody casts *Charm Person*, and Pochak rolls a natural 1 on his saving throw.
 - Delighted by Melody's fiddle, Pochak reveals their stronghold at Zorzula's Rest (a day's travel away), their goblin leader Ruxithid, and their mission to steal Netherese obelisk shards from Phandalin's well, bar, shrine, and shop.
 - Pochak states that couriers carried the obsidian cornerstone home and denies taking any townsfolk.
-- Another goblin slaps Pochak to shatter the charm, shouting that their plan faces ruin, and both sides roll initiative (Jae Pierre rolls with advantage) before pausing for the night.
+- Another goblin slaps Pochak to shatter the charm, shouting that their plan faces ruin, and both sides roll initiative (Jae Paire rolls with advantage) before pausing for the night.
 
 ## NPCs
 
 ### Halia Thornton
-The austere, prim guildmaster of the Miner's Exchange who holds ties to the Zhentarim. She accepted Jae Pierre's rose and agreed to a lunch date after the party steadied her shop, sharing that strange goblins shoved her with an unseen force and stole an obsidian cornerstone before fleeing south.
+The austere, prim guildmaster of the Miner's Exchange who holds ties to the Zhentarim. She accepted Jae Paire's rose and agreed to a lunch date after the party steadied her shop, sharing that strange goblins shoved her with an unseen force and stole an obsidian cornerstone before fleeing south.
 
 ### Pochak
 A Sawplee goblin Psi Commander who interrogated the party via telepathy at the woodland camp. He rolled a natural 1 against Melody's *Charm Person* spell and disclosed Ruxithid's name, Zorzula's Rest, and the four Phandalin shard targets before an ally slapped him out of the charm.
@@ -148,10 +148,10 @@ Enchanted stones sold by Ziggy at the Miner's Exchange that broadcast music acro
 Cast by the priest of Lathander to shield the party's briefing and ritual preparations from outside listeners across any plane.
 
 ### Guidance
-Cast by Aeolus on Jae Pierre to add 1d4 to his Persuasion check while courting Halia Thornton.
+Cast by Aeolus on Jae Paire to add 1d4 to his Persuasion check while courting Halia Thornton.
 
 ### Druidcraft
-Cast by Aeolus to blossom a wildflower seed into a rose for Jae Pierre's romantic pitch.
+Cast by Aeolus to blossom a wildflower seed into a rose for Jae Paire's romantic pitch.
 
 ### Message
 Cast by Aeolus to calm Pochak's suspicions and draw the Sawplee commander into conversation.
@@ -165,20 +165,20 @@ Cast by Melody on Pochak, who rolled a natural 1 and revealed his tribe's target
 Aeolus spent one Wild Shape charge to transform into a giant crab and haul boulders for the Miner's Exchange repairs.
 
 ### Lyric Inspiration
-Jae Pierre spent his Lyric Inspiration (1d8) to raise his Persuasion check from 13 to 16 while flirting with Halia Thornton.
+Jae Paire spent his Lyric Inspiration (1d8) to raise his Persuasion check from 13 to 16 while flirting with Halia Thornton.
 
 ### Heroic Inspiration
 Aeolus spent his Heroic Inspiration to reroll a poor Persuasion check when parleying with the Sawplee commander.
 
 ## Boons
 
-### Lyric Inspiration (Jae Pierre)
-Jojo awarded Jae Pierre a fresh Lyric Inspiration at the end of the session for his memorable courtship scene with Halia Thornton.
+### Lyric Inspiration (Jae Paire)
+Jojo awarded Jae Paire a fresh Lyric Inspiration at the end of the session for his memorable courtship scene with Halia Thornton.
 
 ## Table Banter
 
 - **Sartorial & Hair Roasts**: When Haig joined the call, Cole teased him about cutting his own hair and raiding his dad's closet for his shirt, while Dre asked how Haig grew a beard overnight before backing up Haig's shirt choice. Cole also grilled Haig for drinking water out of a massive thermos.
-- **Jae Pierre's Type**: Cole insisted that Jae Pierre's weakness for austere, unimpressed women had sat in his character notes from day one, sparking jokes from Dre, Haig, and Jojo about "mommy issues" and "dommy mommies."
+- **Jae Paire's Type**: Cole insisted that Jae Paire's weakness for austere, unimpressed women had sat in his character notes from day one, sparking jokes from Dre, Haig, and Jojo about "mommy issues" and "dommy mommies."
 - **French & Mistranslations**: Dre called Cole out for bidding Halia "adieu" right after setting a lunch date for the next day, triggering a debate over Cole's French degree and Dre telling an anecdote about Jimmy Carter's infamous Polish mistranslation.
-- **VTT Upgrades & Holiday Art**: Jojo showed off 3D tokens, vertical height lines for flying familiars like Ozzy, and range indicators—though Cole pointed out that the nervous sweat emoji appeared to spray from Jae Pierre's groin. After the cliffhanger, Jojo shared custom holiday character portraits and a party icon in the chat.
-- **The Zhentarim Reveal**: Right as the session wrapped, Jojo asked when the party planned to tell Jae Pierre about Halia's Zhentarim ties—causing Cole to erupt in mock betrayal that his companions let Jae Pierre set up a lunch date with a shady faction operative without warning him.
+- **VTT Upgrades & Holiday Art**: Jojo showed off 3D tokens, vertical height lines for flying familiars like Ozzy, and range indicators—though Cole pointed out that the nervous sweat emoji appeared to spray from Jae Paire's groin. After the cliffhanger, Jojo shared custom holiday character portraits and a party icon in the chat.
+- **The Zhentarim Reveal**: Right as the session wrapped, Jojo asked when the party planned to tell Jae Paire about Halia's Zhentarim ties—causing Cole to erupt in mock betrayal that his companions let Jae Paire set up a lunch date with a shady faction operative without warning him.

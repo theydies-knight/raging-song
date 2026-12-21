@@ -1,4 +1,5 @@
 ---
+title: From a Deep Cave, Shout it Out
 date: 2026-10-05
 ---
 # Summary

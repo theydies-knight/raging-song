@@ -20,11 +20,11 @@ date: 2026-12-20
 
 ## Story Summary
 
-**Opening salvo:** As [[Pochak]] snapped out of charm, [[Alinar Dormitor|Alinar]] warded himself, [[Aeolus Stormcaller|Aeolus]], and [[Melody Sparkleheart|Melody]] with *Aid*. Aeolus sliced a *Lightning Bolt* across 3 goblins, [[Jae Paire]] ignited *Spirit Guardians* like a radiant lawnmower, and Melody slowed 4 raiders with a drowsy fiddle lullaby while Alinar shoved brawlers away from a prone Aeolus.
+**Opening salvo:** As Pochak snapped out of charm, [[Alinar Dormitor|Alinar]] warded himself, Aeolus, and [[Melody Sparkleheart|Melody]] with *Aid*. Aeolus sliced a *Lightning Bolt* across 3 goblins, Jae Paire ignited *Spirit Guardians* like a radiant lawnmower, and Melody slowed 4 raiders with a drowsy fiddle lullaby while Alinar shoved brawlers away from a prone Aeolus.
 
-**Miasma & piñatas:** Alinar debuted *Festering Blast*, melting a Goblin Boss from the inside out before *Misty Step*ping into [[Pochak]]'s face. Jae's spirits juggled another Goblin Boss's head like a piñata, then Jae dropped a huge *Mass Healing Word*. Telekinetically hoisted 30 feet up, Alinar flared his *Heavenly Wings*, burned a Story Point on *Eldritch Blast* to break focus, and glided right back down.
+**Miasma & piñatas:** Alinar debuted *Festering Blast*, melting a Goblin Boss from the inside out before *Misty Step*ping into Pochak's face. Jae's spirits juggled another Goblin Boss's head like a piñata, then Jae dropped a huge *Mass Healing Word*. Telekinetically hoisted 30 feet up, Alinar flared his *Heavenly Wings*, burned a Story Point on *Eldritch Blast* to break focus, and glided right back down.
 
-**The great escape:** With only [[Pochak]] and a poisoned Goblin Hexer left, [[Pochak]] unleashed *Synaptic Rend*—a psionic blast bypassing *Counterspell* that stunned all 4 heroes at once, dropping every concentration spell and popping Ozzy off the map. By the time their minds cleared, Alinar killed the Hexer—only for the party's highest search (19) to fall 1 short of [[Pochak]]'s 20 Stealth.
+**The great escape:** With only Pochak and a poisoned Goblin Hexer left, Pochak unleashed *Synaptic Rend*—a psionic blast bypassing *Counterspell* that stunned all 4 heroes at once, dropping every concentration spell and popping Ozzy off the map. By the time their minds cleared, Alinar killed the Hexer—only for the party's highest search (19) to fall 1 short of Pochak's 20 Stealth.
 
 ## Memorable Moments
 
@@ -41,13 +41,13 @@ date: 2026-12-20
 > "Oh my god, this is worse than London's music."
 
 > [!example] Total Party Stun & Escape
-> [[Pochak]] stunned all 4 heroes in one beat with *Synaptic Rend* (psionic, un-counterable): Aeolus rolled a Nat 1, Alinar 3, Jae 7, and Melody failed the DC 13 Int save. Every active spell dropped, Ozzy vanished, and [[Pochak]] escaped on a 20 Stealth.
+> Pochak stunned all 4 heroes in one beat with *Synaptic Rend* (psionic, un-counterable): Aeolus rolled a Nat 1, Alinar 3, Jae 7, and Melody failed the DC 13 Int save. Every active spell dropped, Ozzy vanished, and Pochak escaped on a 20 Stealth.
 
 ## Scene Breakdown
 
 ### Scene 1: Ambush at the Water's Edge
 
-Before steel flew, Alinar cast *Aid* on himself, Aeolus, and Melody. Aeolus hit 3 enemies with *Lightning Bolt*, pushed [[Pochak]] back with *Wrath of the Sea*, and sent Ozzy to help Alinar. Alinar shoved brawlers away from a prone Aeolus with *Eldritch Blast*, Jae lit up *Spirit Guardians*, and Melody slowed 4 goblins with her fiddle.
+Before steel flew, Alinar cast *Aid* on himself, Aeolus, and Melody. Aeolus hit 3 enemies with *Lightning Bolt*, pushed Pochak back with *Wrath of the Sea*, and sent Ozzy to help Alinar. Alinar shoved brawlers away from a prone Aeolus with *Eldritch Blast*, Jae lit up *Spirit Guardians*, and Melody slowed 4 goblins with her fiddle.
 
 > [!abstract]- Full Combat & Roll Log
 > - Alinar *Aid* (free slot) on Alinar, Aeolus, Melody.
@@ -64,14 +64,14 @@ Aeolus imploded a Brawler with *Shatter* while Alinar introduced *Festering Blas
 > [!abstract]- Full Combat & Roll Log
 > - Alinar spent 1 Luck point (DC 13 Con save, passed on 1st die). Aeolus *Shatter* (killed Brawler; Boss saved).
 > - Brawler B hit Melody (12 bludgeoning; kept concentration).
-> - Commander psychic blast (DC 13 Int): Aeolus Nat 1 (fail, 16), Alinar spent Luck & failed (16), Jae Nat 20 (pass, 8), Melody passed (8). *(GM forgot Incapacitated on this first blast.)*
+> - **Commander psychic blast (DC 13 Int):** Aeolus Nat 1 (fail, 16), Alinar spent Luck & failed (16), Jae Nat 20 (pass, 8), Melody passed (8). *(GM forgot Incapacitated on this first blast.)*
 > - Alinar *Festering Blast* (10 ft line, 4d10 + 2d10 DoT, passed under Ozzy; Hexer saved; Goblin Boss D died taking 7 poison DoT), *Misty Step* to Commander, Intimidation check imposed disadvantage.
 > - Goblin Boss hit Melody (6 dmg; kept conc on 10), charged Jae (Jae spent Heroic Inspiration to hold *Spirit Guardians*, dodged swing; spirits dealt 15 radiant / 3d8 kill).
 > - Jae dropped Brawler C, cast *Mass Healing Word* (2d4+4 = 11, +5 *Disciple of Life*, +7 *Ilmater's Endurance* = 23 HP each). Melody missed *Starry Wisp* (disadv), used *Mantle of Inspiration* (temp HP & free disengage).
 
 ### Scene 3: Stars, Wings, and Poisoned Odds
 
-Trading heavy blows across the beach, Alinar sapped [[Pochak]] with *Vampiric Touch*, then got hoisted 30 feet skyward by telekinesis. Flaring *Heavenly Wings*, Alinar spent a Story Point on *Eldritch Blast* to shatter focus and glide down. Jae topped Alinar off with *Healing Word*, and Melody poisoned the Hexer with *Ray of Sickness*—spoiling a follow-up crit on Alinar.
+Trading heavy blows across the beach, Alinar sapped Pochak with *Vampiric Touch*, then got hoisted 30 feet skyward by telekinesis. Flaring *Heavenly Wings*, Alinar spent a Story Point on *Eldritch Blast* to shatter focus and glide down. Jae topped Alinar off with *Healing Word*, and Melody poisoned the Hexer with *Ray of Sickness*—spoiling a follow-up crit on Alinar.
 
 > [!abstract]- Full Combat & Roll Log
 > - Hexer hit Alinar (23 to hit, 14 psychic cushioned by temp HP). Aeolus *Poison Spray* & wave finished Goblin Boss E (passed DC 13 Wis).
@@ -84,13 +84,13 @@ Trading heavy blows across the beach, Alinar sapped [[Pochak]] with *Vampiric To
 
 ### Scene 4: Mute Witnesses to a Goblin Escape
 
-[[Pochak]] unleashed *Synaptic Rend*, dropping all 4 heroes simultaneously—killing *Slow*, *Spirit Guardians*, *Vampiric Touch*, *Wrath of the Sea*, and Ozzy. The Hexer took parting shots and [[Pochak]] slipped into the brush. Once freed, Alinar healed up and killed the Hexer, but the party's search fell 1 short of [[Pochak]]'s Stealth.
+Pochak unleashed *Synaptic Rend*, dropping all 4 heroes simultaneously—killing *Slow*, *Spirit Guardians*, *Vampiric Touch*, *Wrath of the Sea*, and Ozzy. The Hexer took parting shots and Pochak slipped into the brush. Once freed, Alinar healed up and killed the Hexer, but the party's search fell 1 short of Pochak's Stealth.
 
 > [!abstract]- Full Combat & Roll Log
-> - *Synaptic Rend* (DC 13 Int): Aeolus Nat 1, Alinar 3, Jae 7, Melody failed (all took 16 psychic & Incapacitated). All concentration dropped; Ozzy vanished.
-> - Silent turns: Jae Religion 24 (no divine intervention). Hexer hit Alinar twice (7 & 6 = 13 psychic). Commander failed recharge, whiffed 3 swings, ran 30 ft, hid (**Stealth 20**).
-> - Unstunned: Alinar spent all 4 *Healing Light* dice (16 HP), killed Hexer with *Eldritch Blast* (16 to hit, 8 dmg).
-> - Search checks: Jae 10 (adv); party highest **19** vs. Stealth 20—[[Pochak]] escaped.
+> - ***Synaptic Rend* (DC 13 Int):** Aeolus Nat 1, Alinar 3, Jae 7, Melody failed (all took 16 psychic & Incapacitated). All concentration dropped; Ozzy vanished.
+> - **Silent turns:** Jae Religion 24 (no divine intervention). Hexer hit Alinar twice (7 & 6 = 13 psychic). Commander failed recharge, whiffed 3 swings, ran 30 ft, hid (**Stealth 20**).
+> - **Unstunned:** Alinar spent all 4 *Healing Light* dice (16 HP), killed Hexer with *Eldritch Blast* (16 to hit, 8 dmg).
+> - **Search checks:** Jae 10 (adv); party highest **19** vs. Stealth 20—Pochak escaped.
 
 ## Quick Reference
 

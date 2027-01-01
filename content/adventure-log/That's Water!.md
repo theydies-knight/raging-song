@@ -18,13 +18,13 @@ date: 2026-11-13
 
 ## Story Summary
 
-**Packing the Forge:** Realizing a long rest risked an ambush, [[Aeolus Stormcaller|Aeolus]] and [[Jae Paire]] opted for a short rest by the [[Forge of Souls]]. After learning the brazier only works on its podium, they dipped mundane daggers and [[Alinar Dormitor|Alinar]]'s spider-leg club in the green flames for a temporary +1 buff, then stowed the Forge, *[[Lightbringer]]*, and the magical breastplate in Alinar's *Bag of Holding*.
+**Packing the Forge:** Realizing a long rest risked an ambush, [[Aeolus Stormcaller|Aeolus]] and [[Jae Paire]] opted for a short rest by the Forge of Souls. After learning the brazier only works on its podium, they dipped mundane daggers and [[Alinar Dormitor|Alinar]]'s spider-leg club in the green flames for a temporary +1 buff, then stowed the Forge, *Lightbringer*, and the magical breastplate in Alinar's *Bag of Holding*.
 
 **Door-slamming a wraith:** Drawn by lingering dread to the south, Jae forced open a brittle door, saw the shrieking wraith Mormesk, and promptly slammed the door shut. [[Melody Sparkleheart|Melody]] kicked off combat anyway; Mormesk resisted three straight *Sear Undead* attempts from Jae before Alinar blasted him apart with *Eldritch Blast*, lifting the cave's oppressive aura and opening Mormesk's chest and journals.
 
-**Freshwater calamari:** Following Jae's "always go right" rule, the party found the booming underground lake that names [[Wave Echo Cave]]. Overjoyed, Aeolus dove straight in without checking and met a giant freshwater squid. After rations and *Speak with Animals* failed to appease it—and Jae got grappled twice—Aeolus turned the water caustic with *Wrath of the Sea*, Melody freed Jae with *Command*, and Alinar fried it with *Witch Bolt* and *Eldritch Blast*.
+**Freshwater calamari:** Following Jae's "always go right" rule, the party found the booming underground lake that names Wave Echo Cave. Overjoyed, Aeolus dove straight in without checking and met a giant freshwater squid. After rations and *Speak with Animals* failed to appease it—and Jae got grappled twice—Aeolus turned the water caustic with *Wrath of the Sea*, Melody freed Jae with *Command*, and Alinar fried it with *Witch Bolt* and *Eldritch Blast*.
 
-**Terrifying guards & silencing the Spider:** Spotting two bugbear guards near Nundro's likely prison, Alinar channeled all his pent-up rage at Jae Paire into a chilling tirade, terrifying them into surrendering without a blow. Cornering [[Nezznar, the Spider|The Spider]], Jae roasted his lack of eight limbs in a Sean Connery voice before Aeolus abruptly ended parley by dropping *Silence* on the drow.
+**Terrifying guards & silencing the Spider:** Spotting two bugbear guards near Nundro's likely prison, Alinar channeled all his pent-up rage at Jae Paire into a chilling tirade, terrifying them into surrendering without a blow. Cornering The Spider, Jae roasted his lack of eight limbs in a Sean Connery voice before Aeolus abruptly ended parley by dropping *Silence* on the drow.
 
 ## Memorable Moments
 
@@ -44,13 +44,13 @@ date: 2026-11-13
 
 ### Scene 1: Licking Wounds at the Forge
 
-Debating rest lengths, Aeolus and Jae realized a long rest would hand the advantage to [[Nezznar, the Spider|The Spider]]. Examining the green brazier, they learned it only functions on its podium and could safely be stored away in Alinar's *Bag of Holding*. Before packing it with *[[Lightbringer]]* and the magical breastplate, Alinar, Aeolus, and Melody bathed their mundane daggers—and Alinar's severed spider-leg club—in the flames for a temporary +1 buff, then took a short rest.
+Debating rest lengths, Aeolus and Jae realized a long rest would hand the advantage to The Spider. Examining the green brazier, they learned it only functions on its podium and could safely be stored away in Alinar's *Bag of Holding*. Before packing it with *Lightbringer* and the magical breastplate, Alinar, Aeolus, and Melody bathed their mundane daggers—and Alinar's severed spider-leg club—in the flames for a temporary +1 buff, then took a short rest.
 
 > [!abstract]- Full Combat & Roll Log
-> - Insight (long vs. short rest): Aeolus & Jae both dirty 20 (with *Guidance*).
-> - Arcana on the Forge: Jae Nat 20, Aeolus 29, Alinar 23.
+> - **Insight (long vs. short rest):** Aeolus & Jae both dirty 20 (with *Guidance*).
+> - **Arcana on the Forge:** Jae Nat 20, Aeolus 29, Alinar 23.
 > - Alinar cast *Cure Wounds* on Aeolus & Melody (28 HP each) before the 1-hour short rest.
-> - GM short rest reward: all casters recovered 1 expended spell slot of each level.
+> - **GM short rest reward:** all casters recovered 1 expended spell slot of each level.
 
 ### Scene 2: Slamming the Door on Mormesk
 
@@ -58,11 +58,11 @@ Investigating a dreadful aura to the south, Jae forced open a brittle door, spot
 
 > [!abstract]- Full Combat & Roll Log
 > - Jae Perception 8 on door, failed Sleight of Hand, forced open with Athletics; GM awarded 1 Fortune Point for slamming it shut.
-> - Initiative: Jae Nat 20.
-> - R1: Melody *True Strike* crossbow (8 dmg), closed door. Jae *Sear Undead* (Mormesk passed DC 15 Wis with 16). Mormesk missed Jae twice (even after GM spent 1 Fortune Point). Alinar *Sacred Flame* (dodge). Aeolus *Starry Wisp* (10 radiant, illuminated); Ozy took Help action; Aeolus History 13 (identified wraith Mormesk).
-> - R2: Melody *Vicious Mockery* (saved). Jae *Sear Undead* (Mormesk passed with 16 again). Mormesk phased through Jae at Alinar; Alinar cast *Shield* via staff (AC 22), causing a miss even after GM's 2nd Fortune Point. Alinar 2 *Eldritch Blasts* (20 force, bloodied, pushed 20 ft). Aeolus *Starry Wisp* (4 radiant); Melody Halfling Luck (Nat 1 → 15, 5 magical piercing).
-> - R3: Jae *Sear Undead* #3 (Mormesk saved again, 1-in-8 odds); Jae walked out. Mormesk hit Melody for 23 necrotic (passed DC 14 Con save, no max HP loss). Alinar 2 *Eldritch Blasts* (22 force, kill shot).
-> - Post-combat: Aeolus Arcana 27 (dark connection severed). Chest looted: 5 malachite gems, 1 platinum-filigreed wooden pipe, 1,100 cp, 1,600 sp, 600 gp.
+> - **Initiative:** Jae Nat 20.
+> - **R1:** Melody *True Strike* crossbow (8 dmg), closed door. Jae *Sear Undead* (Mormesk passed DC 15 Wis with 16). Mormesk missed Jae twice (even after GM spent 1 Fortune Point). Alinar *Sacred Flame* (dodge). Aeolus *Starry Wisp* (10 radiant, illuminated); Ozy took Help action; Aeolus History 13 (identified wraith Mormesk).
+> - **R2:** Melody *Vicious Mockery* (saved). Jae *Sear Undead* (Mormesk passed with 16 again). Mormesk phased through Jae at Alinar; Alinar cast *Shield* via staff (AC 22), causing a miss even after GM's 2nd Fortune Point. Alinar 2 *Eldritch Blasts* (20 force, bloodied, pushed 20 ft). Aeolus *Starry Wisp* (4 radiant); Melody Halfling Luck (Nat 1 → 15, 5 magical piercing).
+> - **R3:** Jae *Sear Undead* #3 (Mormesk saved again, 1-in-8 odds); Jae walked out. Mormesk hit Melody for 23 necrotic (passed DC 14 Con save, no max HP loss). Alinar 2 *Eldritch Blasts* (22 force, kill shot).
+> - **Post-combat:** Aeolus Arcana 27 (dark connection severed). Chest looted: 5 malachite gems, 1 platinum-filigreed wooden pipe, 1,100 cp, 1,600 sp, 600 gp.
 
 ### Scene 3: The Freshwater Squid Incident
 
@@ -80,12 +80,12 @@ Following Jae's "always go right" rule, the party entered the roaring undergroun
 
 ### Scene 4: Intimidating Bugbears & Silencing the Spider
 
-Heading north along the stream, Aeolus spotted two bugbear guards near Nundro's likely cell. Pushed to try diplomacy, Alinar exploded in a terrifying rant channeling his anger at Jae Paire, making the bugbears surrender on the spot. Cornering [[Nezznar, the Spider|The Spider]], Jae mocked his name in a Sean Connery voice and accused him of torturing children before Aeolus cast *Silence* directly over the drow to kick off combat.
+Heading north along the stream, Aeolus spotted two bugbear guards near Nundro's likely cell. Pushed to try diplomacy, Alinar exploded in a terrifying rant channeling his anger at Jae Paire, making the bugbears surrender on the spot. Cornering The Spider, Jae mocked his name in a Sean Connery voice and accused him of torturing children before Aeolus cast *Silence* directly over the drow to kick off combat.
 
 > [!abstract]- Full Combat & Roll Log
 > - Aeolus used *Message* to warn party, cast *Guidance* and took Help action for Alinar.
 > - Alinar spent 1 Luck point to cancel disadvantage; Intimidation Nat 20 (bugbears surrendered instantly).
-> - Aeolus cast *Silence* on [[Nezznar, the Spider|The Spider]]; initiative rolled at session end.
+> - Aeolus cast *Silence* on The Spider; initiative rolled at session end.
 
 ## Quick Reference
 

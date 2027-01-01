@@ -14,18 +14,18 @@ date: 2026-11-29
 - **Lathander's Resurrection:** The priest of [[Lathander]] prepares the ritual inside [[Toff]]'s shop using [[Lightbringer]] and 6,000 gp in components, waiting on the party to resolve town unrest.
 - **Four Strange Crimes in Phandalin:** Investigate the desecrated [[Shrine of Luck]], smashed bar at [[The Sleeping Giant]], tilted [[Miner's Exchange]], and wrecked well behind [[Barthen's Provisions]], plus rumors of gremlins and missing townsfolk.
 - **Gabriel and the Forge of Souls:** [[Gabriel]] hunts the [[Forge of Souls]] and pushes toward tyranny; the party must keep the artifact hidden and moving.
-- **Netherese Obelisk Shards & Lolth's Fear:** [[Toff]] guards 2 shards in a divination-proof chest while others remain missing; [[Lolth]] fears a tentacled entity tied to these artifacts.
+- **Netherese Obelisk Shards & Lolth's Fear:** Toff guards 2 shards in a divination-proof chest while others remain missing; [[Lolth]] fears a tentacled entity tied to these artifacts.
 - **Halia Thornton & Magic Mouth Stones:** [[Halia Thornton]] agitates the crowd against [[Harbin Wester]] while peddling sound stones playing [[London Castle]]'s music.
 
 ## Story Summary
 
-**Seaweed & celestial dreams:** After breaking the [[Spider Staff]]'s curse, [[Aeolus Stormcaller|Aeolus]] hugged Jae Paire for the first (and last) time, wrapped the staff in purified seaweed from the squid's cavern, and bound it to his pack. In a gray dream void, [[Dracalis]] warned [[Alinar Dormitor|Alinar]] that [[Gabriel]] had become a law-obsessed fanatic—and urged him to keep the [[Forge of Souls]] hidden while taking [[Lightbringer]] to a priest of [[Lathander]] to restore the Morninglord.
+**Seaweed & celestial dreams:** After breaking the [[Spider Staff]]'s curse, [[Aeolus Stormcaller|Aeolus]] hugged Jae Paire for the first (and last) time, wrapped the staff in purified seaweed from the squid's cavern, and bound it to his pack. In a gray dream void, [[Dracalis]] warned [[Alinar Dormitor|Alinar]] that Gabriel had become a law-obsessed fanatic—and urged him to keep the Forge of Souls hidden while taking Lightbringer to a priest of Lathander to restore the Morninglord.
 
-**Dread on the road:** [[Melody Sparkleheart]] scrubbed the fish stench off Aeolus with *Prestidigitation* as the heroes departed [[Wave Echo Cave]]. Along the road, Aeolus realized [[Lolth]] genuinely feared whatever tentacled Far Realm power lurked behind the [[Obelisk Shards]], Jae found calm in the shifting winds, and Alinar weighed centuries of rivalry with Gabriel since the [[Spellplague]].
+**Dread on the road:** [[Melody Sparkleheart]] scrubbed the fish stench off Aeolus with *Prestidigitation* as the heroes departed [[Wave Echo Cave]]. Along the road, Aeolus realized Lolth genuinely feared whatever tentacled Far Realm power lurked behind the [[Obelisk Shards]], Jae found calm in the shifting winds, and Alinar weighed centuries of rivalry with Gabriel since the [[Spellplague]].
 
-**Panic in Phandalin:** A furious mob surrounded Townmaster's Hall over missing neighbors and gremlins while [[Halia Thornton]] stoked outrage against helpless [[Harbin Wester]]. [[Kimberly]] pulled the party inside to brief them on 4 bizarre crimes—at the [[Shrine of Luck]], [[The Sleeping Giant]], [[Miner's Exchange]], and [[Barthen's Provisions]]—plus Halia's *Magic Mouth* stones blaring rival singer [[London Castle]]. Handed a wooden pipe, Jae vowed to crack the case.
+**Panic in Phandalin:** A furious mob surrounded Townmaster's Hall over missing neighbors and gremlins while Halia Thornton stoked outrage against helpless Harbin Wester. [[Kimberly]] pulled the party inside to brief them on 4 bizarre crimes—at the Shrine of Luck, The Sleeping Giant, Miner's Exchange, and Barthen's Provisions—plus Halia's *Magic Mouth* stones blaring rival singer London Castle. Handed a wooden pipe, Jae vowed to crack the case.
 
-**Vaults & resurrection price:** At [[Toff]]'s shop, [[Toff]] sealed the cursed [[Spider Staff]] in a vanishing chest and locked [[Nezznar, the Spider|Nezznar]]'s obelisk shard alongside the first in her divination-proof vault while [[Gwyn Oresong]] advised keeping the [[Forge of Souls]] moving. Inside *Leomund's Tiny Hut*, the resident priest of [[Lathander]] offered to perform the resurrection ritual right there; the party liquidated spare loot to pay 6,000 gp for components, leaving 69 gp in their coffers.
+**Vaults & resurrection price:** At Toff's shop, Toff sealed the cursed Spider Staff in a vanishing chest and locked [[Nezznar, the Spider|Nezznar]]'s obelisk shard alongside the first in her divination-proof vault while [[Gwyn Oresong]] advised keeping the Forge of Souls moving. Inside *Leomund's Tiny Hut*, the resident priest of Lathander offered to perform the resurrection ritual right there; the party liquidated spare loot to pay 6,000 gp for components, leaving 69 gp in their coffers.
 
 ## Memorable Moments
 
@@ -39,30 +39,30 @@ date: 2026-11-29
 > "Oh, we'll do more than look. We will see. And we'll get to the bottom of it. And if my name is not Jae Paire, with the pipe and all."
 
 > [!example] Dracalis's Dream Revelation
-> In a gray dream void atop a shifting moonscape, [[Dracalis]] revealed that [[Lightbringer]] alone can reincorporate [[Lathander]] through a faithful priest's ritual—without needing the [[Forge of Souls]].
+> In a gray dream void atop a shifting moonscape, Dracalis revealed that Lightbringer alone can reincorporate Lathander through a faithful priest's ritual—without needing the Forge of Souls.
 
 > [!example] What Even Lolth Fears
-> Reflecting on his vision, [[Aeolus Stormcaller|Aeolus]] realized [[Lolth]]'s warning came from genuine fear of a tentacled Far Realm menace tied to the [[Obelisk Shards]], rather than [[Lathander]]'s light.
+> Reflecting on his vision, Aeolus realized Lolth's warning came from genuine fear of a tentacled Far Realm menace tied to the Obelisk Shards, rather than Lathander's light.
 
 ## Scene Breakdown
 
 ### Scene 1: Rest and Seaweed in Wave Echo Cave
 
-Aeolus hugged Jae (who drifted back to sleep dreaming of his neighbor's fluffy dog). During his 4-hour elven trance, Aeolus determined the [[Spider Staff]] would spare him while cursing anyone else, then gathered seaweed from the squid's chamber and performed a water purification ritual to strap it safely to his pack.
+Aeolus hugged Jae (who drifted back to sleep dreaming of his neighbor's fluffy dog). During his 4-hour elven trance, Aeolus determined the Spider Staff would spare him while cursing anyone else, then gathered seaweed from the squid's chamber and performed a water purification ritual to strap it safely to his pack.
 
 > [!abstract]- Full Combat & Roll Log
-> - Aeolus cast *Guidance* during trance: 23 check assessing the [[Spider Staff]].
+> - Aeolus cast *Guidance* during trance: 23 check assessing the Spider Staff.
 
 ### Scene 2: Dracalis's Warning in the Gray Void
 
-[[Dracalis]] pulled [[Alinar Dormitor|Alinar]] into a featureless gray void draped in cool silver-white light and steaming radiance. He warned [[Gabriel]] had struck dark bargains, abandoned [[Lathander]], and embraced fanatical order, urging Alinar to hide the [[Forge of Souls]] and bring [[Lightbringer]] to a priest of [[Lathander]] (suggesting [[Leilon]]). The floor shifted into a moonscape where a woman's shadow danced around the sun's light before Alinar woke.
+Dracalis pulled Alinar into a featureless gray void draped in cool silver-white light and steaming radiance. He warned Gabriel had struck dark bargains, abandoned Lathander, and embraced fanatical order, urging Alinar to hide the Forge of Souls and bring Lightbringer to a priest of Lathander (suggesting [[Leilon]]). The floor shifted into a moonscape where a woman's shadow danced around the sun's light before Alinar woke.
 
 > [!abstract]- Full Combat & Roll Log
 > - Alinar failed Arcana (void pull) and History (asked about his past).
 
 ### Scene 3: Reflections on the Road
 
-[[Melody Sparkleheart]] cleaned herself and Aeolus with *Prestidigitation*. As Alinar shared his dream, each hero wrestled with the road ahead—Aeolus pieced together [[Lolth]]'s fear of tentacles, Jae set aside his lost-sleep grumpiness to sense hope and foreboding on the wind, and Alinar gauged [[Gabriel]]'s speed since the [[Spellplague]].
+Melody Sparkleheart cleaned herself and Aeolus with *Prestidigitation*. As Alinar shared his dream, each hero wrestled with the road ahead—Aeolus pieced together Lolth's fear of tentacles, Jae set aside his lost-sleep grumpiness to sense hope and foreboding on the wind, and Alinar gauged Gabriel's speed since the Spellplague.
 
 > [!abstract]- Full Combat & Roll Log
 > - Aeolus Insight dirty 20 (Lolth spoke out of fear) and 14 (feared tentacles, not Lathander).
@@ -71,17 +71,17 @@ Aeolus hugged Jae (who drifted back to sleep dreaming of his neighbor's fluffy d
 
 ### Scene 4: Uproar at Townmaster's Hall
 
-Spotting an angry mob besieging Townmaster's Hall, the party was pulled indoors by [[Kimberly]], who sent [[Harbin Wester]] to his office. She warned Melody about [[Halia Thornton]]'s *Magic Mouth* stones playing [[London Castle]] and detailed 4 strange crimes: the desecrated [[Shrine of Luck]], smashed bar at [[The Sleeping Giant]], tilted [[Miner's Exchange]] cornerstone, and wrecked well at [[Barthen's Provisions]]. Alinar pulled a wooden pipe from the [[Bag of Holding]] for Jae.
+Spotting an angry mob besieging Townmaster's Hall, the party was pulled indoors by Kimberly, who sent Harbin Wester to his office. She warned Melody about Halia Thornton's *Magic Mouth* stones playing London Castle and detailed 4 strange crimes: the desecrated Shrine of Luck, smashed bar at The Sleeping Giant, tilted Miner's Exchange cornerstone, and wrecked well at Barthen's Provisions. Alinar pulled a wooden pipe from the [[Bag of Holding]] for Jae.
 
 > [!abstract]- Full Combat & Roll Log
-> - Approaching town Perception: Aeolus 17, Jae 13 (advantage).
+> - **Approaching town Perception:** Aeolus 17, Jae 13 (advantage).
 
 ### Scene 5: Sanctuary and Sacrifice at Toff's Shop
 
-[[Toff]] and [[Gwyn Oresong]] welcomed the party back. Toff cast *Identify* on the [[Spider Staff]], donned gardening gloves, and locked it inside a vanishing floor chest; she also sealed [[Nezznar, the Spider|Nezznar]]'s obelisk shard with the first inside her divination-proof vault. Gwyn urged keeping the [[Forge of Souls]] moving. Inside *Leomund's Tiny Hut*, the priest of [[Lathander]] revealed he could perform the resurrection ritual right there. Toff quoted 5,000 gp (diamond) + 1,000 gp (powdered ruby) and waived the 1,000 gp ritual bowl fee; the party drained their reserves and sold spare gear to pay 6,000 gp, leaving 69 gp.
+Toff and Gwyn Oresong welcomed the party back. Toff cast *Identify* on the Spider Staff, donned gardening gloves, and locked it inside a vanishing floor chest; she also sealed Nezznar's obelisk shard with the first inside her divination-proof vault. Gwyn urged keeping the Forge of Souls moving. Inside *Leomund's Tiny Hut*, the priest of Lathander revealed he could perform the resurrection ritual right there. Toff quoted 5,000 gp (diamond) + 1,000 gp (powdered ruby) and waived the 1,000 gp ritual bowl fee; the party drained their reserves and sold spare gear to pay 6,000 gp, leaving 69 gp.
 
 > [!abstract]- Full Combat & Roll Log
-> - Party paid 6,000 gp: 40 pp + 4,000 gp + silver (~4,700 gp) from [[Bag of Holding]] + 1,300 gp liquidated loot. Left 69 gp (+ 500 gp diamond & *Statuette of Augury* held in reserve).
+> - Party paid 6,000 gp: 40 pp + 4,000 gp + silver (~4,700 gp) from Bag of Holding + 1,300 gp liquidated loot. Left 69 gp (+ 500 gp diamond & *Statuette of Augury* held in reserve).
 
 ## Quick Reference
 

@@ -14,18 +14,18 @@ date: 2026-12-13
 - **Sawplee Ambush:** Initiative stands locked with 5–10 psionic Sawplee goblins in the southern woods, ready for round 1 next session.
 - **Zorzula's Rest & Ruxithid:** [[Pochak]] revealed the Sawplees answer to [[Ruxithid]] at [[Zorzula's Rest]] (within a day's travel), where couriers carried the [[Miner's Exchange]] cornerstone.
 - **Phandalin's Remaining Crime Sites:** Inspect the desecrated [[Shrine of Luck]] (townsfolk still trapped), [[The Sleeping Giant]], and smashed well behind [[Barthen's Provisions]].
-- **Missing Townsfolk:** [[Pochak]] denied his goblins kidnapped residents, leaving the true abductors unknown.
+- **Missing Townsfolk:** Pochak denied his goblins kidnapped residents, leaving the true abductors unknown.
 - **Lathander's Ritual:** Priest of Lathander continues prepping inside *Leomund's Tiny Hut*.
-- **Ziggy's Music Stones:** Melody's former manager Ziggy distributes *Magic Mouth* music stones through the [[Miner's Exchange]].
+- **Ziggy's Music Stones:** Melody's former manager Ziggy distributes *Magic Mouth* music stones through the Miner's Exchange.
 - **Jae Paire's Luncheon & Halia's Secret:** Jae promised to dine with [[Halia Thornton]] tomorrow, unaware his companions suspect her of Zhentarim ties.
 
 ## Story Summary
 
-**Bracing the Exchange:** Stepping out from *Leomund's Tiny Hut*, the heroes visited the tilted [[Miner's Exchange]], where austere guildmaster [[Halia Thornton]] directed repairs. [[Aeolus Stormcaller|Aeolus]] shifted into a giant crab to haul boulders, [[Jae Paire]] heaved blocks into place, [[Alinar Dormitor|Alinar]] kicked stones tight, and [[Melody Sparkleheart|Melody]] worked the crowd. Armed with *Guidance* and a *Druidcraft* rose, Jae pitched a stiff courtship line, scored a lunch date for tomorrow, and learned strange goblins shoved Halia with unseen force before fleeing south with an obsidian cornerstone.
+**Bracing the Exchange:** Stepping out from *Leomund's Tiny Hut*, the heroes visited the tilted Miner's Exchange, where austere guildmaster Halia Thornton directed repairs. [[Aeolus Stormcaller|Aeolus]] shifted into a giant crab to haul boulders, [[Jae Paire]] heaved blocks into place, [[Alinar Dormitor|Alinar]] kicked stones tight, and [[Melody Sparkleheart|Melody]] worked the crowd. Armed with *Guidance* and a *Druidcraft* rose, Jae pitched a stiff courtship line, scored a lunch date for tomorrow, and learned strange goblins shoved Halia with unseen force before fleeing south with an obsidian cornerstone.
 
-**Song & static:** Tracking prints south for an hour with Aeolus's osprey familiar Ozy, the party found 5–10 goblins in a wooded copse. Melody marched in fiddling a bawdy goblin drinking song, getting most of them dancing while two hung back to probe the party telepathically. Aeolus traced their innate psionics to illithid influence (not thralls), and Alinar addressed commander [[Pochak]] in Deep Speech after recognizing "Sawplee" as the illithid word for goblin.
+**Song & static:** Tracking prints south for an hour with Aeolus's osprey familiar Ozy, the party found 5–10 goblins in a wooded copse. Melody marched in fiddling a bawdy goblin drinking song, getting most of them dancing while two hung back to probe the party telepathically. Aeolus traced their innate psionics to illithid influence (not thralls), and Alinar addressed commander Pochak in Deep Speech after recognizing "Sawplee" as the illithid word for goblin.
 
-**Loose lips & cold steel:** When [[Pochak]] stonewalled, Melody cast *Charm Person*—and he rolled a Nat 1, cheerfully spilling that 4 Sawplee teams raided Phandalin's well, bar, shrine, and shop to gather Netherese [[Obelisk Shards|obelisk shards]] for [[Ruxithid]] at [[Zorzula's Rest]]. Before he could answer about missing townsfolk, an ally slapped him awake, breaking the spell and sparking initiative as the session ended.
+**Loose lips & cold steel:** When Pochak stonewalled, Melody cast *Charm Person*—and he rolled a Nat 1, cheerfully spilling that 4 Sawplee teams raided Phandalin's well, bar, shrine, and shop to gather Netherese [[Obelisk Shards|obelisk shards]] for Ruxithid at Zorzula's Rest. Before he could answer about missing townsfolk, an ally slapped him awake, breaking the spell and sparking initiative as the session ended.
 
 ## Memorable Moments
 
@@ -39,27 +39,27 @@ date: 2026-12-13
 > "Shut up, Pochak! You said too much. By now, our entire plan is in trouble."
 
 > [!example] The Sawplee Conspiracy Exposed
-> 4 psionic Sawplee goblin teams raided Phandalin under [[Ruxithid]] to steal Netherese [[Obelisk Shards|obelisk shards]] for [[Zorzula's Rest]]—uncovered through Aeolus's Arcana, Alinar's Deep Speech, and Melody's *Charm Person*.
+> 4 psionic Sawplee goblin teams raided Phandalin under Ruxithid to steal Netherese obelisk shards for Zorzula's Rest—uncovered through Aeolus's Arcana, Alinar's Deep Speech, and Melody's *Charm Person*.
 
 ## Scene Breakdown
 
 ### Scene 1: Briefing Inside the Tiny Hut
 
-Protected by *Leomund's Tiny Hut*, the priest of Lathander continued ritual preparations with 6,000 gp tucked in [[Toff]]'s pockets. The party heard Ziggy was selling *Magic Mouth* music stones through the [[Miner's Exchange]] and picked the tilted Exchange as their first of the 4 Phandalin crime scenes.
+Protected by *Leomund's Tiny Hut*, the priest of Lathander continued ritual preparations with 6,000 gp tucked in [[Toff]]'s pockets. The party heard Ziggy was selling *Magic Mouth* music stones through the Miner's Exchange and picked the tilted Exchange as their first of the 4 Phandalin crime scenes.
 
 ### Scene 2: Stabilizing the Miner's Exchange
 
-Arriving at the leaning building, the heroes pitched in beside town workers after learning [[Halia Thornton]] wouldn't talk until the structure was safe. Aeolus shifted into a giant crab to haul earth and boulders, Jae muscled stones into position, Alinar locked them tight, and Melody sold the crowd on her "labor."
+Arriving at the leaning building, the heroes pitched in beside town workers after learning Halia Thornton wouldn't talk until the structure was safe. Aeolus shifted into a giant crab to haul earth and boulders, Jae muscled stones into position, Alinar locked them tight, and Melody sold the crowd on her "labor."
 
 > [!abstract]- Full Combat & Roll Log
 > - Jae Strength dirty 20; Alinar Dexterity 17; Aeolus spent 1 Wild Shape (giant crab); Melody rolled Performance.
 
 ### Scene 3: A Rose for Miss Thornton
 
-Backed by Aeolus's *Guidance* and *Druidcraft* rose plus Melody's Help action, Jae courted [[Halia Thornton]], landing a lunch date for tomorrow and learning strange goblins shoved her with unseen force, stole an obsidian cornerstone, and fled south. Jae tripped over his own feet leaving, narrowly avoided by a worker's shout distracting Halia.
+Backed by Aeolus's *Guidance* and *Druidcraft* rose plus Melody's Help action, Jae courted Halia Thornton, landing a lunch date for tomorrow and learning strange goblins shoved her with unseen force, stole an obsidian cornerstone, and fled south. Jae tripped over his own feet leaving, narrowly avoided by a worker's shout distracting Halia.
 
 > [!abstract]- Full Combat & Roll Log
-> - Jae Persuasion (advantage + *Guidance* d4): 13; spent Lyric Inspiration (d8) → 16 total.
+> - **Jae Persuasion (advantage + *Guidance* d4):** 13; spent Lyric Inspiration (d8) → 16 total.
 > - Jae failed Dex save (advantage) exiting.
 
 ### Scene 4: Tracking the Raiders South
@@ -71,7 +71,7 @@ Summoning his osprey familiar Ozy to spot the trail, Aeolus guided the party an 
 
 ### Scene 5: Fiddles, Telepathy, and Deep Speech
 
-Melody recalled a goblin drinking song and strutted in fiddling as most goblins danced. Two held back, probing the party telepathically. Aeolus diagnosed innate illithid-touched psionics (not hive-mind thralls), calmed commander [[Pochak]] with *Message*, and Alinar spoke Deep Speech upon hearing the tribal name "Sawplee."
+Melody recalled a goblin drinking song and strutted in fiddling as most goblins danced. Two held back, probing the party telepathically. Aeolus diagnosed innate illithid-touched psionics (not hive-mind thralls), calmed commander Pochak with *Message*, and Alinar spoke Deep Speech upon hearing the tribal name "Sawplee."
 
 > [!abstract]- Full Combat & Roll Log
 > - Melody History 15, Performance 20 (10+10), Perception 3; Aeolus Perception 26; Jae Perception Nat 20.
@@ -79,10 +79,10 @@ Melody recalled a goblin drinking song and strutted in fiddling as most goblins 
 
 ### Scene 6: Pochak's Confession and the Coming Fight
 
-When [[Pochak]] refused to return the stone, Melody cast *Charm Person*. He divulged [[Zorzula's Rest]] (a day away), leader [[Ruxithid]], the 4 shard targets, and that couriers already took the cornerstone—while denying abducting townsfolk. An ally slapped him awake, shattering the charm and triggering initiative before pausing for the night.
+When Pochak refused to return the stone, Melody cast *Charm Person*. He divulged Zorzula's Rest (a day away), leader Ruxithid, the 4 shard targets, and that couriers already took the cornerstone—while denying abducting townsfolk. An ally slapped him awake, shattering the charm and triggering initiative before pausing for the night.
 
 > [!abstract]- Full Combat & Roll Log
-> - [[Pochak]] rolled Nat 1 on save vs. *Charm Person*.
+> - Pochak rolled Nat 1 on save vs. *Charm Person*.
 > - Initiative rolled (Jae with advantage); session paused before round 1.
 
 ## Quick Reference

@@ -57,9 +57,9 @@ article {
     max-width: 58ch;
   }
 
-  p > strong {
+  strong {
     color: var(--gray);
-    font-weight: 600;
+    font-weight: 700;
   }
 
   img {
@@ -70,6 +70,10 @@ article {
 
 a {
   font-weight: 400 !important;
+}
+
+strong a {
+  font-weight: inherit !important;
 }
 
 a.internal.broken {

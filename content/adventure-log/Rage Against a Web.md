@@ -18,7 +18,7 @@ date: 2026-11-22
 
 ## Story Summary
 
-**Shattering the Spider's plan:** The Raging Song cornered [[Nezznar, the Spider]] beside a towering dwarven statue where a bound, motionless Nundro Rockseeker lay. Nezznar stepped past Aeolus's dome of *Silence* to summon a yugoloth, but Alinar *Misty Step*ped in and blasted him straight back into the silence, snapping his concentration and banishing the fiend into an alien rift. Aeolus seared Nezznar's staff with *Heat Metal* and snatched it from the floor as phantom spiders scuttled across his skin.
+**Shattering the Spider's plan:** The Raging Song cornered Nezznar, the Spider beside a towering dwarven statue where a bound, motionless Nundro Rockseeker lay. Nezznar stepped past Aeolus's dome of *Silence* to summon a yugoloth, but Alinar *Misty Step*ped in and blasted him straight back into the silence, snapping his concentration and banishing the fiend into an alien rift. Aeolus seared Nezznar's staff with *Heat Metal* and snatched it from the floor as phantom spiders scuttled across his skin.
 
 **Total lockdown:** Melody draped the hall in *Mantle of Majesty* and *Bane*, forcing a bugbear to flee with *Command*. Alinar flared his *Necrotic Shroud* and locked Nezznar down with *Hold Person*, letting Aeolus batter him against the stone wall with *Wrath of the Sea* before Jae Paire knocked the drow out cold with a non-lethal cudgel blow. Melody and Alinar quickly wiped out the remaining bugbear guards.
 
@@ -32,7 +32,7 @@ date: 2026-11-22
 > "Aha, you have been thwacked hard and mightily! And might I say, the power of friendship has again won the day! For evildoers will never match the collective joyous triumph of the greatest bosom companions these lands hath ever known! And I say again: huzzah, you sleepy bastard!"
 
 > [!example] The Netherese Obelisk Revelation
-> Under interrogation, [[Nezznar, the Spider]] revealed he sought the Forge of Souls to reconstruct shattered Netherese obelisks buried beneath Phandalin for the Zhentarim.
+> Under interrogation, Nezznar, the Spider revealed he sought the Forge of Souls to reconstruct shattered Netherese obelisks buried beneath Phandalin for the Zhentarim.
 
 > [!quote] Nundro Rockseeker — *executing Nezznar with a mining pick*
 > "Under the eyes of Dumathoin… sometimes a spider is a friend. And sometimes a spider is best treated like vermin."
@@ -41,7 +41,7 @@ date: 2026-11-22
 
 ### Scene 1: Wrath in the Temple
 
-The Raging Song breached the inner sanctum beside Dumathoin's statue to face [[Nezznar, the Spider]] and his bugbear guards. Nezznar stepped out of the *Silence* dome to summon a yugoloth, only for Alinar to blast him back inside and collapse the portal into an alien rift. Aeolus forced Nezznar to drop his staff with *Heat Metal* and snatched it up despite phantom arachnids crawling on his skin. Stacked debuffs—*Bane*, *Necrotic Shroud*, and *Hold Person*—completely immobilized the drow, allowing Jae Paire to knock him cold with a cudgel while Melody and Alinar cleared the bugbears.
+The Raging Song breached the inner sanctum beside Dumathoin's statue to face Nezznar, the Spider and his bugbear guards. Nezznar stepped out of the *Silence* dome to summon a yugoloth, only for Alinar to blast him back inside and collapse the portal into an alien rift. Aeolus forced Nezznar to drop his staff with *Heat Metal* and snatched it up despite phantom arachnids crawling on his skin. Stacked debuffs—*Bane*, *Necrotic Shroud*, and *Hold Person*—completely immobilized the drow, allowing Jae Paire to knock him cold with a cudgel while Melody and Alinar cleared the bugbears.
 
 > [!abstract]- Full Combat & Roll Log
 > - Jae won initiative, charged in, and cast *Spirit Guardians* (hit Nezznar & a bugbear).
@@ -62,7 +62,7 @@ Aeolus revived Nundro Rockseeker, who learned of Tharden's death and demanded bl
 > - Aeolus cast *Cure Wounds* via *Staff of Healing* on Nundro.
 > - Jae revived Nezznar with smelling salts (DC 22 Medicine pass).
 > - Nezznar attempted *Suggestion* on Alinar (resisted).
-> - Loot: 3,408 gp and 1 *Potion of Vitality*.
+> - **Loot:** 3,408 gp and 1 *Potion of Vitality*.
 
 ### Scene 3: The Weaver's Bite
 

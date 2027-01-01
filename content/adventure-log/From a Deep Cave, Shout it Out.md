@@ -19,13 +19,13 @@ date: 2026-10-05
 
 ## Story Summary
 
-**Death in the chasm:** Near a 20-foot chasm in [[Wave Echo Cave]], [[Jae Paire]] and [[Alinar Dormitor|Alinar]] discovered the remains of [[The Rockseekers|Tharden]] Rockseeker. Channeling [[Ilmater]], Jae cast *Speak with Dead*, learning Tharden had been impaled by rockfall and finished off by [[Nezznar, the Spider|The Spider]]—a drow mage allied with bugbears. Tharden left a blunt farewell calling Nundro an idiot and Gundren a butthead before slipping back into rest.
+**Death in the chasm:** Near a 20-foot chasm in Wave Echo Cave, [[Jae Paire]] and [[Alinar Dormitor|Alinar]] discovered the remains of [[The Rockseekers|Tharden]] Rockseeker. Channeling [[Ilmater]], Jae cast *Speak with Dead*, learning Tharden had been impaled by rockfall and finished off by The Spider—a drow mage allied with bugbears. Tharden left a blunt farewell calling Nundro an idiot and Gundren a butthead before slipping back into rest.
 
 **Descent into darkness:** After identifying Tharden's *Cloak of Protection*, the party climbed down a 20-foot rope past a mutated goblin corpse with an elongated skull. Alinar floated down on spectral wings, sensing heavy necrotic energy, and tossed Toff's fortune tokens to pick the eastern tunnels littered with ancient miners' remains. Stealth vanished instantly when Jae bellowed across the echoing halls to ask Alinar what he was doing.
 
 **Corridor meat grinder:** Three stirge swarms, zombies, and two ogre zombies surged toward the noise. [[Melody Sparkleheart|Melody]] crippled the horde with *Slow*, Jae anchored the bottleneck with *Guardian of Faith* after stirges broke his *Spirit Guardians*, and Aeolus threaded a *Lightning Bolt* down the hall before blasting the last ogre zombie apart from the inside with *Wrath of the Sea*. Alinar cleared stirges with *Eldritch Blast* and delivered a firm "dope slap of healing" to Jae's helmet.
 
-**Celestial warning & spore trap:** Beneath 35-foot-high reliefs of dwarf and gnome miners, Jae identified a collapsed southern passage as the cave's original grand entrance. Alinar reached [[Dracalis]], who warned that [[Gabriel]]'s plot threatens the Forge of Souls and pointed east through the fungal tunnels. Pushing onward, Jae determined the mushrooms were likely inedible just before Aeolus narrowly dodged an explosive spore burst.
+**Celestial warning & spore trap:** Beneath 35-foot-high reliefs of dwarf and gnome miners, Jae identified a collapsed southern passage as the cave's original grand entrance. Alinar reached Dracalis, who warned that Gabriel's plot threatens the Forge of Souls and pointed east through the fungal tunnels. Pushing onward, Jae determined the mushrooms were likely inedible just before Aeolus narrowly dodged an explosive spore burst.
 
 ## Memorable Moments
 
@@ -39,13 +39,13 @@ date: 2026-10-05
 > "I direct the stream of briny water into one of the cavities in his body where it's open, and he bursts from the inside."
 
 > [!example] Celestial Warning from Dracalis
-> [[Dracalis]] pierced through the planar interference of [[Wave Echo Cave]] to warn Alinar that [[Gabriel]]'s plot threatens to consume the Forge of Souls.
+> Dracalis pierced through the planar interference of Wave Echo Cave to warn Alinar that Gabriel's plot threatens to consume the Forge of Souls.
 
 ## Scene Breakdown
 
 ### Scene 1: Echoes from Beyond the Grave
 
-[[Jae Paire]] and [[Alinar Dormitor|Alinar]] searched the campsite at the chasm's rim and found the body of [[The Rockseekers|Tharden]] Rockseeker, killed by untended stonefall injuries and stripped of valuables except his cloak. Jae cast *Speak with Dead* to ask about the Forge of Souls, cavern dangers, and [[Nezznar, the Spider|The Spider]], learning the Spider is a drow with bugbears and receiving Tharden's blunt farewell messages for Gundren and Nundro. Alinar ritual-cast *Identify* on the cloak, revealing a *Cloak of Protection*.
+Jae Paire and Alinar searched the campsite at the chasm's rim and found the body of Tharden Rockseeker, killed by untended stonefall injuries and stripped of valuables except his cloak. Jae cast *Speak with Dead* to ask about the Forge of Souls, cavern dangers, and The Spider, learning the Spider is a drow with bugbears and receiving Tharden's blunt farewell messages for Gundren and Nundro. Alinar ritual-cast *Identify* on the cloak, revealing a *Cloak of Protection*.
 
 ### Scene 2: Descent into the Chasm
 
@@ -60,7 +60,7 @@ The party descended a 20-foot fixed rope into the lower cavern tier, passing a b
 
 ### Scene 3: The Bottleneck at the Hot Gates
 
-[[Jae Paire]] shouted across the echoing stone halls to Alinar, blowing stealth and waking stirge swarms, zombies, and two ogre zombies. Stirges swarmed Jae and grappled Aeolus, while the party held a narrow corridor bottleneck. After a brief 5-minute scotch break to brace for fallout, [[Melody Sparkleheart|Melody]] slowed the undead advance, Aeolus cleared the hall with *Lightning Bolt* and *Wrath of the Sea*, Jae anchored the choke point with *Guardian of Faith*, and Alinar picked off stirges with *Eldritch Blast* before healing Jae with a "dope slap of healing." Aeolus detonated the last ogre zombie from within using a pressurized jet of briny water, and the remaining slowed zombies fell easily.
+Jae Paire shouted across the echoing stone halls to Alinar, blowing stealth and waking stirge swarms, zombies, and two ogre zombies. Stirges swarmed Jae and grappled Aeolus, while the party held a narrow corridor bottleneck. After a brief 5-minute scotch break to brace for fallout, Melody slowed the undead advance, Aeolus cleared the hall with *Lightning Bolt* and *Wrath of the Sea*, Jae anchored the choke point with *Guardian of Faith*, and Alinar picked off stirges with *Eldritch Blast* before healing Jae with a "dope slap of healing." Aeolus detonated the last ogre zombie from within using a pressurized jet of briny water, and the remaining slowed zombies fell easily.
 
 > [!abstract]- Full Combat & Roll Log
 > - Jae Paire cast *Spirit Guardians* (3rd-level); stirges swarmed him, dealing piercing damage and breaking concentration despite spending a Fortune Point to reroll the Con save.
@@ -73,11 +73,11 @@ The party descended a 20-foot fixed rope into the lower cavern tier, passing a b
 
 ### Scene 4: Reliefs, Dracalis, and Toxic Spores
 
-At a 35-foot-high intersection carved with ancient dwarf and gnome miner reliefs, Jae deduced that a collapsed southern passage was the original grand entrance to [[Wave Echo Cave]]. Aeolus detected a corrupted mycelial network to the east while Melody felt pulled toward the Forge of Souls. Alinar pushed through heavy magical interference to contact [[Dracalis]], who warned of [[Gabriel]]'s threat to the Forge and urged them east as the lesser of evils. Entering the fungal caverns, Jae attempted to commune with the mushrooms—concluding only not to eat them—just before Aeolus dodged an explosive spore burst as the session ended.
+At a 35-foot-high intersection carved with ancient dwarf and gnome miner reliefs, Jae deduced that a collapsed southern passage was the original grand entrance to Wave Echo Cave. Aeolus detected a corrupted mycelial network to the east while Melody felt pulled toward the Forge of Souls. Alinar pushed through heavy magical interference to contact Dracalis, who warned of Gabriel's threat to the Forge and urged them east as the lesser of evils. Entering the fungal caverns, Jae attempted to commune with the mushrooms—concluding only not to eat them—just before Aeolus dodged an explosive spore burst as the session ended.
 
 > [!abstract]- Full Combat & Roll Log
 > - Jae Paire inspected the carved reliefs: History 20.
-> - Alinar contacted [[Dracalis]]: Arcana 21.
+> - Alinar contacted Dracalis: Arcana 21.
 > - Jae Paire failed a Survival check at disadvantage trying to commune with cavern mushrooms.
 > - Aeolus passed a Dexterity saving throw to evade an explosive spore burst.
 

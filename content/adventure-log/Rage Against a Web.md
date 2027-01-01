@@ -2,149 +2,115 @@
 title: Rage Against a Web
 date: 2026-11-22
 ---
-## Summary
 
-The Raging Song cornered [[Nezznar, the Spider]] within the cavernous halls of [[Wave Echo Cave]]. The drow mastermind stood flanked by bugbear brutes near a towering dwarven statue. At the feet of the monument lay the bound, motionless form of Nundro Rockseeker. Anticipating combat, Aeolus smothered the center of the hall beneath a dome of magical silence. Combat sparked the moment Jae Paire strode into the chamber, summoning radiant spirits that carved into the surrounding shadows.
+> [!info] Rage Against a Web at a Glance
+> - **Route:** [[Wave Echo Cave]] inner sanctum (shrine of Dumathoin)
+> - **Current Location:** [[Wave Echo Cave]] — Temple of Dumathoin
+> - **Key Beats:** Dismantled and knocked out [[Nezznar, the Spider]]; learned of Zhentarim backing & Netherese obelisk shards beneath Phandalin; Nundro Rockseeker executed Nezznar; Lolth cursed Aeolus's grip & Alinar's mind (Jae cleansed Alinar); party reached **Level 7**
+> - **Party Status:** Level 7 milestone awarded; Jae spent Story Point & *Wind Beads* charge (*Greater Restoration*); Alinar used *Necrotic Shroud*, *Ioun Stone* (*Hold Person*) & 1 Luck point; Aeolus still cursed gripping the *Spider Staff* until dawn
 
-Nezznar slipped past the silence field and retaliated with dark conjuration, summoning an imposing fiend from across the planes. Alinar reacted without hesitation. He slipped through space with a teleportation spell, lined up his sight, and struck the drow with crackling eldritch beams. The blast hurled Nezznar back into the silence field. The blow shattered Nezznar's concentration, snapping the portal shut and banishing the yugoloth. Aeolus seized the momentum. He cast an incendiary spell to turn Nezznar's spider-topped staff searing hot, forcing the villain to drop the rod. Aeolus flashed forward, snatched the weapon from the floor, and felt phantom arachnids scuttle across his flesh.
+## Active Threads
 
-The adventurers broke the enemy with overwhelming control. Melody warped the battlefield with a potent song of affliction, cursing Nezznar and his guards with doubt while her supernatural glamour sent a bugbear fleeing in terror. Alinar unleashed his celestial shroud, wreathed himself in necrotic terror, and froze Nezznar in place with paralyzing magic. Aeolus battered the defenseless mage with an oceanic tempest, slamming him against the stone walls. With the boss pinned, Jae Paire stepped forward and delivered a club strike to Nezznar's temple, knocking the drow cold. Melody and Alinar eliminated the remaining bugbear guards with precise blasts and shattered thunder.
+- **The Netherese Obelisk Shards:** [[Nezznar, the Spider]] revealed that shards of an ancient Netherese obelisk exist around and beneath Phandalin. The party must investigate local landmarks before other factions claim them.
+- **Zhentarim Involvement:** Nezznar secured financing from the Black Network to find the Forge of Souls; the Zhentarim may investigate when he stops reporting.
+- **The Spider's Curse:** Aeolus remains unable to release Nezznar's *Spider Staff*. Jae Paire must spend divine power at dawn to cleanse Lolth's grip.
+- **Reclaiming Wave Echo Cave:** Nundro Rockseeker survived capture. The party must escort him to Phandalin and help secure the mines and Forge of Souls for the Rockseekers.
 
-With the chamber cleared, the party bound the fallen drow in chains. Aeolus channeled healing magic into Nundro, rousing the grieving dwarf who learned of his brother's demise at the cave entrance. Jae Paire used smelling salts to shock Nezznar back to consciousness. Under intense interrogation and crude threats from Alinar, Nezznar confessed his ties to the Zhentarim. He revealed his ambition to use the Forge of Souls to piece together shattered Netherese obelisk shards scattered near Phandalin. When Nezznar spat defiance, Nundro stepped forward, invoked the name of the dwarven god Dumathoin, and drove a mining pick straight into the villain's skull. The victory brought peril of its own: Aeolus found his fingers fused to the spider staff, and when Alinar examined the artifact, Lolth struck his mind with a vicious curse. Jae Paire called upon Ilmater to sever Lolth's grasp on Alinar, leaving Aeolus to endure the cursed grip until morning light.
+## Story Summary
 
-## Threads
+**Shattering the Spider's plan:** The Raging Song cornered [[Nezznar, the Spider]] beside a towering dwarven statue where a bound, motionless Nundro Rockseeker lay. Nezznar stepped past Aeolus's dome of *Silence* to summon a yugoloth, but Alinar *Misty Step*ped in and blasted him straight back into the silence, snapping his concentration and banishing the fiend into an alien rift. Aeolus seared Nezznar's staff with *Heat Metal* and snatched it from the floor as phantom spiders scuttled across his skin.
 
-- **The Netherese Obelisk Shards:** Nezznar revealed that pieces of an ancient Netherese obelisk exist around and beneath Phandalin. The party must investigate local landmarks to locate these artifacts before other factions claim them.
-- **Zhentarim Involvement:** Nezznar secured financing from the Black Network to find the Forge of Souls. The Zhentarim may send agents to inspect Wave Echo Cave when their contact fails to report.
-- **The Spider's Curse:** Aeolus remains unable to let go of Nezznar's staff. Jae Paire must expend divine power at dawn to cleanse the druid of Lolth's lingering grip.
-- **Reclaiming Wave Echo Cave:** Nundro Rockseeker survived his capture. The party must escort him to Phandalin and help secure the mines and the Forge of Souls for the surviving Rockseeker family.
+**Total lockdown:** Melody draped the hall in *Mantle of Majesty* and *Bane*, forcing a bugbear to flee with *Command*. Alinar flared his *Necrotic Shroud* and locked Nezznar down with *Hold Person*, letting Aeolus batter him against the stone wall with *Wrath of the Sea* before Jae Paire knocked the drow out cold with a non-lethal cudgel blow. Melody and Alinar quickly wiped out the remaining bugbear guards.
+
+**Confession & miner's justice:** Reviving Nundro with healing magic and Nezznar with smelling salts, the party interrogated the drow with crude threats from Alinar. Nezznar confessed to working with the Zhentarim to use the Forge of Souls to reassemble shattered Netherese obelisk shards near and beneath Phandalin. When Nezznar defied them, Nundro invoked Dumathoin and drove a mining pick into his skull.
+
+**The weaver's bite:** Victory carried a sting—Aeolus's fingers fused to the cursed *Spider Staff*. When Alinar cast *Identify*, Lolth invaded his mind and slashed 27 off his max HP. Jae Paire burned a *Wind Beads* charge to cast *Greater Restoration* on Alinar, leaving Aeolus to endure the cursed grip until dawn.
 
 ## Memorable Moments
 
-> [!note]
+> [!quote] Jae Paire — *after knocking Nezznar unconscious with a non-lethal bonk*
 > "Aha, you have been thwacked hard and mightily! And might I say, the power of friendship has again won the day! For evildoers will never match the collective joyous triumph of the greatest bosom companions these lands hath ever known! And I say again: huzzah, you sleepy bastard!"
-> - Jae Paire
-> *Jae Paire delivers an absurdly pompous speech after knocking Nezznar unconscious with a non-lethal bonk to the skull.*
 
-> [!note]
-> **Nezznar sought the Forge of Souls to reconstruct shattered Netherese obelisks buried beneath Phandalin for the Zhentarim.**
-> *Under interrogation, the drow plotter revealed the true scope of the aberrant threat endangering the region.*
+> [!example] The Netherese Obelisk Revelation
+> Under interrogation, [[Nezznar, the Spider]] revealed he sought the Forge of Souls to reconstruct shattered Netherese obelisks buried beneath Phandalin for the Zhentarim.
 
-> [!note]
+> [!quote] Nundro Rockseeker — *executing Nezznar with a mining pick*
 > "Under the eyes of Dumathoin… sometimes a spider is a friend. And sometimes a spider is best treated like vermin."
-> - Nundro Rockseeker
-> *Nundro avenges his murdered brother by burying a mining pick in Nezznar's skull.*
 
-## Scenes
+## Scene Breakdown
 
 ### Scene 1: Wrath in the Temple
 
-#### *The Raging Song breaches the inner sanctum to confront Nezznar the Spider and his retinue.*
+The Raging Song breached the inner sanctum beside Dumathoin's statue to face [[Nezznar, the Spider]] and his bugbear guards. Nezznar stepped out of the *Silence* dome to summon a yugoloth, only for Alinar to blast him back inside and collapse the portal into an alien rift. Aeolus forced Nezznar to drop his staff with *Heat Metal* and snatched it up despite phantom arachnids crawling on his skin. Stacked debuffs—*Bane*, *Necrotic Shroud*, and *Hold Person*—completely immobilized the drow, allowing Jae Paire to knock him cold with a cudgel while Melody and Alinar cleared the bugbears.
 
-- Jae Paire wins initiative and charges forward, summoning a maelstrom of *Spirit Guardians* that scorches both Nezznar and a bugbear.
-- Nezznar retreats from the magical silence bubble and casts *Summon Fiend*, calling an imposing yugoloth onto the field.
-- Alinar teleports via *Misty Step* and lands an *Eldritch Blast* on Nezznar, knocking him back into the silence bubble and breaking his concentration on the fiend.
-- The yugoloth gets sucked into an interplanar rift that appears alien and non-fiendish.
-- Aeolus casts *Heat Metal* on Nezznar's staff, forcing the villain to drop the weapon. Aeolus teleports in, snatches the staff with a natural 20 Sleight of Hand check, and feels phantom spiders crawling across his skin.
-- Melody activates Mantle of Majesty and casts *Bane*, debilitating Nezznar and a bugbear guard.
-- Nezznar retaliates with *Magic Missile* against Jae Paire, breaking concentration on *Spirit Guardians*.
-- Alinar activates Necrotic Shroud to frighten Nezznar, then uses an Ioun stone spell and a Lucky point to paralyze him with *Hold Person*.
-- Aeolus unleashes Wrath of the Sea, shoving the paralyzed drow into the wall with tidal frost.
-- Jae Paire charges in with a non-lethal cudgel blow, knocking Nezznar unconscious.
-- Melody commands one bugbear to flee with a bonus action *Command*, then vaporizes the straggler with *Shatter* while Alinar guns down the second guard with *Eldritch Blast*.
+> [!abstract]- Full Combat & Roll Log
+> - Jae won initiative, charged in, and cast *Spirit Guardians* (hit Nezznar & a bugbear).
+> - Nezznar exited *Silence*, cast *Summon Fiend* (yugoloth).
+> - Alinar *Misty Step* + *Eldritch Blast* knocked Nezznar back into *Silence*, breaking concentration; yugoloth pulled into an alien, non-fiendish rift.
+> - Aeolus *Heat Metal* (10 fire) forced Nezznar to drop the *Spider Staff*; Aeolus teleported in and grabbed it (Sleight of Hand Nat 20).
+> - Melody activated *Mantle of Majesty* & cast *Bane* (Nezznar & bugbear).
+> - Nezznar *Magic Missile* broke Jae's concentration on *Spirit Guardians*.
+> - Alinar triggered *Necrotic Shroud* (frightened Nezznar), then cast *Hold Person* via *Ioun Stone* + 1 Luck point (paralyzed Nezznar).
+> - Aeolus *Wrath of the Sea* slammed Nezznar into the wall; Jae spent a Story Point to turn a near-miss into a non-lethal cudgel knockout.
+> - Melody bonus-action *Command* (flee) on one bugbear, vaporized straggler with *Shatter*; Alinar shot the second bugbear with *Eldritch Blast*.
 
 ### Scene 2: The Miner's Justice
 
-#### *An interrogation reveals dark plots before vengeance claims the Spider.*
+Aeolus revived Nundro Rockseeker, who learned of Tharden's death and demanded blood. Jae brought Nezznar around with smelling salts, and Alinar threatened him with a soiled bugbear loincloth. Nezznar confessed his Zhentarim backing and plot to reassemble Netherese obelisk shards near and beneath Phandalin using the Forge of Souls. After a failed psychic *Suggestion* ("Choke on it yourself"), Nundro invoked Dumathoin and executed the drow with a mining pick. The party looted 3,408 gp and a *Potion of Vitality*.
 
-- Aeolus casts *Cure Wounds* through the Staff of Healing on Nundro Rockseeker, who learns of his brother's death and demands blood.
-- Jae Paire revives Nezznar with smelling salts following a successful DC 22 Medicine check.
-- Alinar threatens Nezznar with a soiled bugbear loincloth to force compliance.
-- Nezznar confesses under interrogation: he partnered with the Zhentarim to find the Forge of Souls so he could assemble shards of a shattered Netherese obelisk.
-- Nezznar hints that additional obelisk shards sit right beneath Phandalin.
-- Nezznar attempts a psychic *Suggestion* on Alinar ("Choke on it yourself"), but Alinar resists the mental intrusion.
-- Nundro steps forward, denounces the drow before a statue of Dumathoin, and executes Nezznar with a mining pick.
-- The adventurers loot 3,408 gold pieces and a Potion of Vitality from the chamber.
+> [!abstract]- Full Combat & Roll Log
+> - Aeolus cast *Cure Wounds* via *Staff of Healing* on Nundro.
+> - Jae revived Nezznar with smelling salts (DC 22 Medicine pass).
+> - Nezznar attempted *Suggestion* on Alinar (resisted).
+> - Loot: 3,408 gp and 1 *Potion of Vitality*.
 
 ### Scene 3: The Weaver's Bite
 
-#### *A cursed artifact strikes back at the victors.*
+Aeolus realized he could not open his fingers or drop the *Spider Staff*. Alinar cast *Identify* and was hit by a psychic vision of a drow woman atop a monstrous spider—Lolth lashed out, draining Alinar's maximum HP. Jae burned a charge from his *Wind Beads* to cast *Greater Restoration*, purging the curse from Alinar, and promised to cleanse Aeolus at dawn.
 
-- Aeolus discovers he cannot open his fingers or drop Nezznar's staff.
-- Alinar casts *Identify* on the staff to inspect the enchantment.
-- A psychic vision of a drow woman astride a monstrous spider invades Alinar's consciousness as Lolth lashes out.
-- Alinar fails the saving throw against Lolth's curse, suffering a reduction of 27 to his maximum hit points.
-- Jae Paire invokes the power of Ilmater through his Wind Beads, casting *Greater Restoration* to purge the curse from Alinar.
-- With his high-tier magic spent for the day, Jae Paire promises to cleanse the staff's hold on Aeolus once the sun rises.
+> [!abstract]- Full Combat & Roll Log
+> - Alinar failed save vs. Lolth's curse: -27 max HP.
+> - Jae cast *Greater Restoration* via *Wind Beads* (daily charge spent), restoring Alinar's max HP.
 
-## NPCs
+## Quick Reference
 
-### Nezznar the Spider
+### NPCs & Creatures
 
-A male drow mage and Zhentarim-backed explorer who seized Wave Echo Cave to find the Forge of Souls. He sought the forge to repair shattered Netherese obelisks. Paralyzed, stripped of his staff, and interrogated by the party, he met his end when Nundro drove a mining pick into his head.
+| Name | Role / Status | Key Session Notes |
+| --- | --- | --- |
+| [[Nezznar, the Spider]] | Deceased antagonist | Zhentarim-backed drow mage; sought Forge of Souls for Netherese obelisk shards; executed by Nundro |
+| Nundro Rockseeker | Rescued survivor | Bound near Dumathoin's statue; avenged Tharden by executing Nezznar with a mining pick |
+| Yugoloth & bugbear guards | Banished / defeated | Yugoloth sucked into alien rift; bugbears cleared by Melody & Alinar |
 
-### Nundro Rockseeker
+### Locations
 
-A dwarven explorer and brother to Gundren and Tharden. The party found him bound and unconscious inside the temple hall. Upon learning of Tharden's murder, Nundro took revenge by executing the helpless Nezznar.
+| Location | Status / Significance |
+| --- | --- |
+| [[Wave Echo Cave]] — Temple of Dumathoin | Cleared; final redoubt of [[Nezznar, the Spider]] |
 
-## Locations
+### Notable Loot & Items
 
-### Wave Echo Cave
+| Item | Effect / State Change |
+| --- | --- |
+| *Spider Staff* | Cursed by Lolth; fused to Aeolus's grip until dawn; punished Alinar's *Identify* (-27 max HP) |
+| *Wind Beads* | Jae spent 1 daily charge to cast *Greater Restoration* on Alinar |
+| *Potion of Vitality* | Very rare draught looted from Nezznar's hoard |
+| Coin Hoard | 3,408 gp looted from chamber |
 
-A subterranean cavern complex holding the legendary Forge of Souls. The party navigated its deep chambers to locate Nezznar's final redoubt beside an ancient shrine dedicated to Dumathoin.
+### Resources & State Changes
 
-## Items
-
-### Spider Staff
-
-A magical quarterstaff made of dark metal topped with a sculpted spider emblem. Nezznar dropped the staff under the heat of Aeolus's spell. The artifact bears a potent curse from Lolth, binding itself to Aeolus's grip and punishing Alinar's mental probe.
-
-### Wind Beads
-
-A magical item held by Jae Paire. He expended a daily charge to cast *Greater Restoration*, severing Lolth's parasitic curse from Alinar.
-
-### Potion of Vitality
-
-A very rare magical draught discovered among Nezznar's personal hoard alongside 3,408 gold pieces.
-
-## Spells
-
-### Heat Metal
-
-Cast by Aeolus on Nezznar's spider staff. The spell dealt 10 fire damage and forced the drow mage to drop his primary focus.
-
-### Hold Person
-
-Cast by Alinar via an Ioun Stone. Reinforced with the Lucky feat, the spell paralyzed Nezznar and left him defenseless against incoming strikes.
-
-### Greater Restoration
-
-Channeled by Jae Paire through his Wind Beads. The spell cured Alinar of Lolth's curse and restored his reduced hit point maximum.
-
-## Resources
-
-### Story Points
-
-Heroic narrative points used during the encounter. Jae Paire burned a story point to secure a non-lethal strike against Nezznar after a near miss.
-
-### Necrotic Shroud
-
-A celestial racial transformation invoked by Alinar. The shroud caused surrounding foes to tremble in fear, enabling Alinar to lock down Nezznar.
-
-### Mantle of Majesty
-
-A Glamour Bard feature activated by Melody. The feature granted her an unearthly visage and enabled her to cast *Command* as a bonus action without expending spell slots.
-
-## Boons
-
-### Level 7 Milestone
-
-Upon destroying Nezznar, liberating Nundro Rockseeker, and securing the Forge of Souls, GM Jo Lee awarded the party a milestone level advancement to Level 7.
+| Resource / Feature | Session Change |
+| --- | --- |
+| **Level 7 Milestone** | Awarded by GM Jo Lee for defeating Nezznar, saving Nundro, and securing the Forge |
+| Story Points | Jae spent 1 for non-lethal knockout strike |
+| *Necrotic Shroud* | Activated by Alinar |
+| *Mantle of Majesty* | Activated by Melody (bonus action *Command*) |
+| Luck Points & *Ioun Stone* | Alinar used 1 Luck point and *Ioun Stone* (*Hold Person*) |
 
 ## Table Banter
 
-- **3D Sprites and Digital Minis:** Andreas and Haig celebrated the new 3D VTT perspective and custom action-figure sprites, while Cole struggled with his camera feed before adding whimsical room lighting.
-- **Literary Smack Talk:** Haig compared an NPC to Fyodor Pavlovich from *The Brothers Karamazov*, prompting Cole to roast him for bringing 19th-century Russian literature into a goblin-slaying dungeon.
-- **The Loincloth Controversy:** Haig proposed gagging the captured drow with a dead bugbear's filthy loincloth. Cole and Andreas reacted with disgust, joking that Tarantino must have directed the scene and wondering what trauma would cause someone to invent that interrogation tactic.
-- **GM Dice Woes:** Jo Lee lamented a terrible string of low rolls and failed saves against the party's stacked debuffs, complaining that the boss got dismantled before showcasing his multiattack burst.
-- **Quack Tonics and Podcasts:** Cole riffed on infomercial supplements after finding the Potion of Vitality, dubbing it "Super Male Vitality" while Andreas posted an indie-folk parody of Alex Jones in the group chat.
+- **3D sprites and digital minis:** Andreas and Haig cheered the new 3D VTT view and action-figure sprites while Cole wrangled his webcam and room lighting.
+- **Literary smack talk:** Haig compared an NPC to Fyodor Pavlovich (*The Brothers Karamazov*), earning a roast from Cole for bringing 19th-century Russian lit to a goblin dungeon.
+- **The loincloth controversy:** Haig's threat with a soiled bugbear loincloth horrified Cole and Andreas, who joked Tarantino directed the scene.
+- **GM dice woes:** Jo Lee lamented awful rolls and failed saves against the party's debuff stack, noting the boss never got to show off his multiattack burst.
+- **Quack tonics and podcasts:** Cole dubbed the *Potion of Vitality* "Super Male Vitality," and Andreas dropped an indie-folk Alex Jones parody in chat.

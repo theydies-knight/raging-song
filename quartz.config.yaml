@@ -12,6 +12,8 @@ configuration:
     - private
     - templates
     - .obsidian
+    - .smart-env
+    - _index.md
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -49,7 +51,7 @@ plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
-      defaultDateType: published
+      defaultDateType: created
       priority:
         - frontmatter
         - git
@@ -84,6 +86,8 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
+    options:
+      maxDepth: 2
     layout:
       position: right
       priority: 30
@@ -145,17 +149,16 @@ plugins:
     enabled: true
   - source: "@quartz-community/folder-page"
     enabled: true
-    options:
-      showFolderCount: false
-      showSubfolders: true
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      title: Campign Wiki
+      title: Campaign Wiki
+      folderDefaultState: collapsed
+      useSavedState: false
       sort:
-        - { by: folder, direction: asc }
+        - { by: folder, direction: desc }
         - title
     layout:
       position: left
@@ -164,16 +167,17 @@ plugins:
     enabled: true
     options:
       localGraph:
-        repelForce: 0.9
-        depth: 3
+        depth: 2
+        repelForce: 0.8
+        fontSize: 0.4
+        tagExclude: [ adventure ]
       globalGraph:
-        repelForce: 0.9
-        depth: -1
+        repelForce: 0.8
     layout:
       position: right
       priority: 10
   - source: "@quartz-community/search"
-    enabled: right
+    enabled: true
     layout:
       position: left
       priority: 20
@@ -196,7 +200,7 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 30
@@ -283,6 +287,14 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true
+    options:
+      blockLanguage: zoommap
+      inlineBlockHeaderId: ZOOMMAP-DATA
+      maxInlineDataBytes: 0
+      defaultIconKey: pin-red
+    order: 55
 layout:
   groups:
     toolbar:

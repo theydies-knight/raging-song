@@ -9,6 +9,14 @@
   font-weight: 400 !important;
 }
 
+// Quartz equivalents of Obsidian's reading-view widths (.markdown-preview-view -> 68ch centered)
+.page-header,
+article {
+  max-width: 68ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 // Page title lives outside <article> in Quartz's layout
 .article-title {
   font-family: var(--headerFont);
@@ -18,7 +26,6 @@
   padding-bottom: 0.45rem;
   margin-bottom: 0.5rem;
   border-bottom: 2px solid var(--secondary);
-  max-width: min(100%, 38rem);
 }
 
 article {
@@ -37,7 +44,6 @@ article {
     font-size: clamp(2rem, 4vw, 2.75rem);
     padding-bottom: 0.45rem;
     border-bottom: 2px solid var(--secondary);
-    max-width: min(100%, 38rem);
   }
 
   h2 {
@@ -46,14 +52,12 @@ article {
     padding-bottom: 0.25rem;
     border-bottom: 1px solid var(--lightgray);
     color: var(--tertiary);
-    max-width: min(100%, 38rem);
   }
 
   h3 {
     font-size: 1.3rem;
     margin-top: 2rem;
     color: var(--gray);
-    max-width: min(100%, 38rem);
   }
 
   h4,
@@ -63,24 +67,33 @@ article {
     margin-top: 1.75rem;
   }
 
-  // Reserve var(--secondary) strictly for clickable links
+  // Reserve var(--secondary) strictly for clickable links; light 300 weight for italics
   em {
     color: inherit;
+    font-weight: 300;
   }
 
-  // Keep prose and callouts to a focused 58ch measure; tables can run wider
+  // Quartz equivalents of .el-p, .el-ul, .el-div -> 56ch centered with pretty wrapping
   p,
-  li,
+  ul,
+  ol,
   .callout {
-    max-width: 58ch;
+    max-width: 56ch;
+    margin-left: auto;
+    margin-right: auto;
+    text-wrap: pretty;
   }
 
   .callout {
     padding: 0.25rem 1.25rem 0.5rem;
 
     p,
+    ul,
+    ol,
     li {
       max-width: 100%;
+      margin-left: 0;
+      margin-right: 0;
     }
   }
 
@@ -91,6 +104,15 @@ article {
   strong {
     color: var(--dark);
     font-weight: 700;
+  }
+
+  // Subtle inline pill styling for backticked math, stats, and counts
+  :not(pre) > code {
+    font-family: var(--codeFont);
+    font-size: 0.88em;
+    background: var(--highlight);
+    padding: 0.1em 0.3em;
+    border-radius: 3px;
   }
 
   th {

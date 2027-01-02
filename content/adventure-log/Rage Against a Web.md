@@ -7,7 +7,7 @@ date: 2026-11-22
 > - **Route:** [[Wave Echo Cave]] inner sanctum (shrine of Dumathoin)
 > - **Current Location:** [[Wave Echo Cave]] — Temple of Dumathoin
 > - **Key Beats:** Dismantled and knocked out [[Nezznar, the Spider]]; learned of Zhentarim backing & Netherese obelisk shards beneath Phandalin; Nundro Rockseeker executed Nezznar; Lolth cursed Aeolus's grip & Alinar's mind (Jae cleansed Alinar); party reached **Level 7**
-> - **Party Status:** Level 7 milestone awarded; Jae spent Story Point & *Wind Beads* charge (*Greater Restoration*); Alinar used *Necrotic Shroud*, *Ioun Stone* (*Hold Person*) & 1 Luck point; Aeolus still cursed gripping the *Spider Staff* until dawn
+> - **Party Status:** Level 7 milestone awarded; Jae spent Story Point & *Wind Beads* charge (*Greater Restoration*); Alinar used *Necrotic Shroud*, *Ioun Stone* (*Hold Person*) & `1 Luck point`; Aeolus still cursed gripping the *Spider Staff* until dawn
 
 ## Active Threads
 
@@ -24,7 +24,7 @@ date: 2026-11-22
 
 **Confession & miner's justice:** Reviving Nundro with healing magic and Nezznar with smelling salts, the party interrogated the drow with crude threats from Alinar. Nezznar confessed to working with the Zhentarim to use the Forge of Souls to reassemble shattered Netherese obelisk shards near and beneath Phandalin. When Nezznar defied them, Nundro invoked Dumathoin and drove a mining pick into his skull.
 
-**The weaver's bite:** Victory carried a sting—Aeolus's fingers fused to the cursed *Spider Staff*. When Alinar cast *Identify*, Lolth invaded his mind and slashed 27 off his max HP. Jae Paire burned a *Wind Beads* charge to cast *Greater Restoration* on Alinar, leaving Aeolus to endure the cursed grip until dawn.
+**The weaver's bite:** Victory carried a sting—Aeolus's fingers fused to the cursed *Spider Staff*. When Alinar cast *Identify*, Lolth invaded his mind and slashed `27` off his max HP. Jae Paire burned a *Wind Beads* charge to cast *Greater Restoration* on Alinar, leaving Aeolus to endure the cursed grip until dawn.
 
 ## Memorable Moments
 
@@ -47,29 +47,29 @@ The Raging Song breached the inner sanctum beside Dumathoin's statue to face Nez
 > - Jae won initiative, charged in, and cast *Spirit Guardians* (hit Nezznar & a bugbear).
 > - Nezznar exited *Silence*, cast *Summon Fiend* (yugoloth).
 > - Alinar *Misty Step* + *Eldritch Blast* knocked Nezznar back into *Silence*, breaking concentration; yugoloth pulled into an alien, non-fiendish rift.
-> - Aeolus *Heat Metal* (10 fire) forced Nezznar to drop the *Spider Staff*; Aeolus teleported in and grabbed it (Sleight of Hand Nat 20).
+> - Aeolus *Heat Metal* (`10 fire`) forced Nezznar to drop the *Spider Staff*; Aeolus teleported in and grabbed it (Sleight of Hand `Nat 20`).
 > - Melody activated *Mantle of Majesty* & cast *Bane* (Nezznar & bugbear).
 > - Nezznar *Magic Missile* broke Jae's concentration on *Spirit Guardians*.
-> - Alinar triggered *Necrotic Shroud* (frightened Nezznar), then cast *Hold Person* via *Ioun Stone* + 1 Luck point (paralyzed Nezznar).
+> - Alinar triggered *Necrotic Shroud* (frightened Nezznar), then cast *Hold Person* via *Ioun Stone* + `1 Luck point` (paralyzed Nezznar).
 > - Aeolus *Wrath of the Sea* slammed Nezznar into the wall; Jae spent a Story Point to turn a near-miss into a non-lethal cudgel knockout.
 > - Melody bonus-action *Command* (flee) on one bugbear, vaporized straggler with *Shatter*; Alinar shot the second bugbear with *Eldritch Blast*.
 
 ### Scene 2: The Miner's Justice
 
-Aeolus revived Nundro Rockseeker, who learned of Tharden's death and demanded blood. Jae brought Nezznar around with smelling salts, and Alinar threatened him with a soiled bugbear loincloth. Nezznar confessed his Zhentarim backing and plot to reassemble Netherese obelisk shards near and beneath Phandalin using the Forge of Souls. After a failed psychic *Suggestion* ("Choke on it yourself"), Nundro invoked Dumathoin and executed the drow with a mining pick. The party looted 3,408 gp and a *Potion of Vitality*.
+Aeolus revived Nundro Rockseeker, who learned of Tharden's death and demanded blood. Jae brought Nezznar around with smelling salts, and Alinar threatened him with a soiled bugbear loincloth. Nezznar confessed his Zhentarim backing and plot to reassemble Netherese obelisk shards near and beneath Phandalin using the Forge of Souls. After a failed psychic *Suggestion* ("Choke on it yourself"), Nundro invoked Dumathoin and executed the drow with a mining pick. The party looted `3,408 gp` and a *Potion of Vitality*.
 
 > [!abstract]- Full Combat & Roll Log
 > - Aeolus cast *Cure Wounds* via *Staff of Healing* on Nundro.
-> - Jae revived Nezznar with smelling salts (DC 22 Medicine pass).
+> - Jae revived Nezznar with smelling salts (`DC 22` Medicine pass).
 > - Nezznar attempted *Suggestion* on Alinar (resisted).
-> - **Loot:** 3,408 gp and 1 *Potion of Vitality*.
+> - **Loot:** `3,408 gp` and `1` *Potion of Vitality*.
 
 ### Scene 3: The Weaver's Bite
 
 Aeolus realized he could not open his fingers or drop the *Spider Staff*. Alinar cast *Identify* and was hit by a psychic vision of a drow woman atop a monstrous spider—Lolth lashed out, draining Alinar's maximum HP. Jae burned a charge from his *Wind Beads* to cast *Greater Restoration*, purging the curse from Alinar, and promised to cleanse Aeolus at dawn.
 
 > [!abstract]- Full Combat & Roll Log
-> - Alinar failed save vs. Lolth's curse: -27 max HP.
+> - Alinar failed save vs. Lolth's curse: `-27 max HP`.
 > - Jae cast *Greater Restoration* via *Wind Beads* (daily charge spent), restoring Alinar's max HP.
 
 ## Quick Reference
@@ -92,20 +92,20 @@ Aeolus realized he could not open his fingers or drop the *Spider Staff*. Alinar
 
 | Item | Effect / State Change |
 | --- | --- |
-| *Spider Staff* | Cursed by Lolth; fused to Aeolus's grip until dawn; punished Alinar's *Identify* (-27 max HP) |
-| *Wind Beads* | Jae spent 1 daily charge to cast *Greater Restoration* on Alinar |
+| *Spider Staff* | Cursed by Lolth; fused to Aeolus's grip until dawn; punished Alinar's *Identify* (`-27 max HP`) |
+| *Wind Beads* | Jae spent `1 daily charge` to cast *Greater Restoration* on Alinar |
 | *Potion of Vitality* | Very rare draught looted from Nezznar's hoard |
-| Coin Hoard | 3,408 gp looted from chamber |
+| Coin Hoard | `3,408 gp` looted from chamber |
 
 ### Resources & State Changes
 
 | Resource / Feature | Session Change |
 | --- | --- |
 | **Level 7 Milestone** | Awarded by GM Jo Lee for defeating Nezznar, saving Nundro, and securing the Forge |
-| Story Points | Jae spent 1 for non-lethal knockout strike |
+| Story Points | Jae spent `1` for non-lethal knockout strike |
 | *Necrotic Shroud* | Activated by Alinar |
 | *Mantle of Majesty* | Activated by Melody (bonus action *Command*) |
-| Luck Points & *Ioun Stone* | Alinar used 1 Luck point and *Ioun Stone* (*Hold Person*) |
+| Luck Points & *Ioun Stone* | Alinar used `1 Luck point` and *Ioun Stone* (*Hold Person*) |
 
 ## Table Banter
 

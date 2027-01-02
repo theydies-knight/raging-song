@@ -10,7 +10,7 @@ async function mouseEnterHandler(
   { clientX, clientY }: { clientX: number; clientY: number },
 ) {
   const link = (activeAnchor = this)
-  if (link.dataset.noPopover === "true") {
+  if (link.dataset.noPopover === "true" || link.classList.contains("broken")) {
     return
   }
 
@@ -109,6 +109,15 @@ async function mouseEnterHandler(
       const elts = [...html.getElementsByClassName("popover-hint")]
       if (elts.length === 0) return
 
+      const articleEl = html.querySelector("article")
+      if (
+        articleEl &&
+        (articleEl.textContent?.trim() ?? "") === "" &&
+        !articleEl.querySelector("img, svg, table, iframe")
+      ) {
+        return
+      }
+
       elts.forEach((elt) => popoverInner.appendChild(elt))
   }
 
@@ -131,7 +140,7 @@ function clearActivePopover() {
 }
 
 function setupPopovers() {
-  const links = [...document.querySelectorAll("a.internal")] as HTMLAnchorElement[]
+  const links = [...document.querySelectorAll("a.internal:not(.broken)")] as HTMLAnchorElement[]
   for (const link of links) {
     link.addEventListener("mouseenter", mouseEnterHandler)
     link.addEventListener("mouseleave", clearActivePopover)

@@ -9,6 +9,18 @@
   font-weight: 400 !important;
 }
 
+// Page title lives outside <article> in Quartz's layout
+.article-title {
+  font-family: var(--headerFont);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.15;
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid var(--secondary);
+  max-width: min(100%, 38rem);
+}
+
 article {
   h1,
   h2,
@@ -17,13 +29,15 @@ article {
   h5,
   h6 {
     font-family: var(--headerFont);
+    font-weight: 400;
     line-height: 1.2;
   }
 
   h1 {
-    font-size: clamp(2rem, 4vw, 2.7rem);
-    padding-bottom: 0.5rem;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    padding-bottom: 0.45rem;
     border-bottom: 2px solid var(--secondary);
+    max-width: min(100%, 38rem);
   }
 
   h2 {
@@ -32,12 +46,14 @@ article {
     padding-bottom: 0.25rem;
     border-bottom: 1px solid var(--lightgray);
     color: var(--tertiary);
+    max-width: min(100%, 38rem);
   }
 
   h3 {
     font-size: 1.3rem;
     margin-top: 2rem;
     color: var(--gray);
+    max-width: min(100%, 38rem);
   }
 
   h4,
@@ -47,25 +63,56 @@ article {
     margin-top: 1.75rem;
   }
 
+  // Reserve var(--secondary) strictly for clickable links
   em {
-    color: var(--secondary);
+    color: inherit;
   }
 
+  // Keep prose and callouts to a focused 58ch measure; tables can run wider
   p,
   li,
   .callout {
     max-width: 58ch;
   }
 
+  .callout {
+    padding: 0.25rem 1.25rem 0.5rem;
+
+    p,
+    li {
+      max-width: 100%;
+    }
+  }
+
+  .callout[data-callout="quote"] {
+    border-left: 3px solid var(--secondary);
+  }
+
   strong {
-    color: var(--gray);
+    color: var(--dark);
     font-weight: 700;
+  }
+
+  th {
+    font-family: var(--bodyFont);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gray);
   }
 
   img {
     max-width: 100%;
     height: auto;
   }
+}
+
+// Lift [!example] callout contrast in dark mode (WCAG AA/AAA)
+:root[saved-theme="dark"] .callout[data-callout="example"] {
+  --color: #c4b5fd;
+  --border: #c4b5fd44;
+  --bg: #c4b5fd14;
 }
 
 a {
@@ -76,19 +123,29 @@ strong a {
   font-weight: inherit !important;
 }
 
+// Visually distinguish unwritten stub links from live links
 a.internal.broken {
   color: var(--secondary);
-  opacity: 0.8;
+  text-decoration: underline dashed;
+  text-underline-offset: 3px;
+  opacity: 0.72;
   transition: opacity 0.2s;
 }
 
 a.internal.broken:hover {
   color: var(--secondary);
   opacity: 1;
-  transition: opacity 0.2s;
 }
 
 img {
   max-width: 100%;
   height: auto;
+}
+
+// Keep campaign title on a single line in narrow mobile headers
+@media (max-width: 600px) {
+  .page-title {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
 }

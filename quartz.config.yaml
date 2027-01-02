@@ -19,7 +19,10 @@ configuration:
     cdnCaching: true
     typography:
       header: Grenze Gotisch
-      body: Literata
+      body:
+        name: Literata
+        weights: [400, 600, 700, 800]
+        includeItalic: true
       code: IBM Plex Mono
     colors:
       lightMode:
